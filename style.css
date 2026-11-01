@@ -1445,6 +1445,55 @@ a, button, .btn {
     }
 }
 
+/* ── Post: where an app is on sale ─────────────────────────────
+ *
+ * The countries and regions a store lists, each a link to that country's
+ * storefront: a grid of short cards rather than a sentence of names, so a
+ * reader finds their own at a glance. Three across, two on a phone, the
+ * look of the Docs page's chapter list. */
+.doc ul.post-markets {
+    list-style: none;
+    padding: 0;
+    margin: 4px 0 22px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px 12px;
+}
+
+.doc ul.post-markets li {
+    margin: 0;
+}
+
+.post-markets a {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    height: 100%;
+    padding: 10px 14px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    background: var(--color-surface);
+    color: var(--color-heading);
+    font-weight: 600;
+}
+
+.post-markets a:hover {
+    border-color: var(--color-primary);
+    color: var(--color-heading);
+}
+
+.post-markets a span {
+    color: var(--color-text-muted);
+    font-weight: 400;
+}
+
+@media (max-width: 640px) {
+    .doc ul.post-markets {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 /* ── Post: commands you are meant to run ───────────────────────
  *
  * Scrolls on its own rather than widening the article: a pacman.conf heredoc

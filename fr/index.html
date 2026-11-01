@@ -48,24 +48,24 @@
 </head>
 <body>
 
-<script>try{var d=document.documentElement;if(localStorage.getItem('verbinal-ios-141-announce-dismissed')==='1')d.classList.add('announce-ios-hidden');if(localStorage.getItem('verbinal-macos-141-announce-dismissed')==='1')d.classList.add('announce-macos-hidden');if(localStorage.getItem('verbinal-windows-141-announce-dismissed')==='1')d.classList.add('announce-windows-hidden');if(localStorage.getItem('verbinal-ubuntu-144-announce-dismissed')==='1')d.classList.add('announce-ubuntu-hidden');if(localStorage.getItem('verbinal-omarchy-144-announce-dismissed')==='1')d.classList.add('announce-omarchy-hidden');}catch(e){}</script>
+<script>try{var d=document.documentElement;if(localStorage.getItem('verbinal-macos-142-announce-dismissed')==='1')d.classList.add('announce-macos-hidden');if(localStorage.getItem('verbinal-ios-141-announce-dismissed')==='1')d.classList.add('announce-ios-hidden');if(localStorage.getItem('verbinal-windows-141-announce-dismissed')==='1')d.classList.add('announce-windows-hidden');if(localStorage.getItem('verbinal-ubuntu-144-announce-dismissed')==='1')d.classList.add('announce-ubuntu-hidden');if(localStorage.getItem('verbinal-omarchy-144-announce-dismissed')==='1')d.classList.add('announce-omarchy-hidden');}catch(e){}</script>
 
-<div class="announce" id="announce-ios">
-    <a href="/fr/blog/verbinal-1-4-1-ios" class="announce-text">
+<div class="announce" id="announce-macos">
+    <a href="/fr/blog/verbinal-1-4-2-macos" class="announce-text">
         <span class="announce-tag">Nouveau</span>
-        <span>Verbinal pour iPhone et iPad 1.4.1 est arrivé &mdash; des visionneuses FITS et de cubes sans compte, et le Portail et le Calcul une fois connecté. Lire les notes</span>
-        <span class="announce-arrow" aria-hidden="true">&rsaquo;</span>
-    </a>
-    <button type="button" class="announce-close" id="announce-ios-close" aria-label="Fermer l’annonce">&times;</button>
-</div>
-
-<div class="announce announce-sub" id="announce-macos">
-    <a href="/fr/blog/verbinal-1-4-1-macos" class="announce-text">
-        <span class="announce-tag">macOS 1.4.1</span>
-        <span>Votre travail sur chaque Mac, les fichiers de Recherche avec Déplacer vers&hellip;, et les GPU dans le Portail. Lire les notes</span>
+        <span>Verbinal pour macOS 1.4.2 est arrivé &mdash; maintenant sur le Mac App Store dans neuf pays et régions, avec les services du CADC là où son registre l’indique et les Assistants connectés. Lire les notes</span>
         <span class="announce-arrow" aria-hidden="true">&rsaquo;</span>
     </a>
     <button type="button" class="announce-close" id="announce-macos-close" aria-label="Fermer l’annonce">&times;</button>
+</div>
+
+<div class="announce announce-sub" id="announce-ios">
+    <a href="/fr/blog/verbinal-1-4-1-ios" class="announce-text">
+        <span class="announce-tag">iPhone et iPad 1.4.1</span>
+        <span>Des visionneuses FITS et de cubes sans compte, et le Portail et le Calcul une fois connecté. Lire les notes</span>
+        <span class="announce-arrow" aria-hidden="true">&rsaquo;</span>
+    </a>
+    <button type="button" class="announce-close" id="announce-ios-close" aria-label="Fermer l’annonce">&times;</button>
 </div>
 
 <div class="announce announce-sub" id="announce-windows">
@@ -251,8 +251,8 @@
                     <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
                 </div>
                 <h3>macOS</h3>
-                <p class="platform-tech">SwiftUI &middot; macOS 14+</p>
-                <p class="platform-desc">Application SwiftUI native. Sessions et calcul en lot avec GPU, recherche dans l’archive du CADC avec découpes, visionneuses FITS et de cubes 3D avec marques, spectres et export de figures, flux de travail de recherche, Calcul à distance, votre travail dans votre propre stockage CANFAR sur chaque Mac si vous le voulez, et un assistant IA facultatif que vous autorisez session par session. Identifiants dans le trousseau macOS. Sur le Mac App Store pour les Mac Apple silicon et Intel.</p>
+                <p class="platform-tech">SwiftUI &middot; macOS 14.4+</p>
+                <p class="platform-desc">Application SwiftUI native. Sessions et calcul en lot avec GPU, recherche dans l’archive du CADC avec découpes, visionneuses FITS et de cubes 3D avec marques, spectres et export de figures, flux de travail de recherche, Calcul à distance, votre travail dans votre propre stockage CANFAR sur chaque Mac si vous le voulez, et un assistant IA facultatif que vous autorisez session par session. Identifiants dans le trousseau macOS. Sur le Mac App Store dans neuf pays et régions, pour les Mac Apple silicon et Intel.</p>
                 <div class="platform-actions">
                     <a href="https://apps.apple.com/app/verbinal/id6761290036" class="store-badge" target="_blank" rel="noopener">
                         <img src="/assets/mac-app-store-badge.svg" alt="Télécharger sur le Mac App Store" width="200">
@@ -426,7 +426,7 @@
             try { localStorage.setItem(key, '1'); } catch (e) {}
         });
     }
-    wire('announce-macos-close', 'announce-macos-hidden', 'verbinal-macos-141-announce-dismissed');
+    wire('announce-macos-close', 'announce-macos-hidden', 'verbinal-macos-142-announce-dismissed');
     wire('announce-windows-close', 'announce-windows-hidden', 'verbinal-windows-141-announce-dismissed');
     wire('announce-ubuntu-close', 'announce-ubuntu-hidden', 'verbinal-ubuntu-144-announce-dismissed');
     wire('announce-omarchy-close', 'announce-omarchy-hidden', 'verbinal-omarchy-144-announce-dismissed');
