@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-8YZCSMB3FG"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-8YZCSMB3FG');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vos spectres, mesurés sur CANFAR&nbsp;: Verbinal pour macOS 1.4.3 — Verbinal</title>
+    <meta name="description" content="Verbinal pour macOS 1.4.3 ouvre vos spectres, et les mesure sur CANFAR. La Visionneuse Spec lit les spectres 1D de HST, JWST, SDSS, ESPaDOnS, SPIRou, du JCMT et de vos propres tables, sans compte. Analyse à distance exécute sept analyses dans votre propre session CANFAR, chaque résultat avec son σ, gardé dans des projets de votre stockage CANFAR.">
+    <meta name="keywords" content="Verbinal, CANFAR, CADC, macOS, SwiftUI, Mac App Store, Visionneuse Spec, Analyse à distance, spectroscopie, spectres 1D, HST, JWST, SDSS, ESPaDOnS, SPIRou, JCMT, ajustement de raies, vitesse radiale, décalage vers le rouge, VizieR, Sesame, MCP, assistant IA">
+    <meta name="author" content="Serhii Zautkin">
+    <meta name="theme-color" content="#060a14">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Vos spectres, mesurés sur CANFAR&nbsp;: Verbinal pour macOS 1.4.3">
+    <meta property="og:description" content="La Visionneuse Spec ouvre vos spectres, sans compte&nbsp;; Analyse à distance les mesure sur CANFAR, dans votre propre session — ajustements de raies, moments, continuum, époques empilées, vitesses radiales et décalages vers le rouge, chacun avec son σ, gardés dans des projets.">
+    <meta property="og:image" content="/assets/blog/verbinal-1-4-3-macos-remote-analysis.png">
+    <meta property="og:image:alt" content="Analyse à distance dans Verbinal pour macOS 1.4.3, application en anglais&nbsp;: les spectres d’un projet à gauche, la raie Hα de Bételgeuse tracée avec sa bande ±1σ, et le volet Source qui dit ce que Verbinal a lu dans le fichier et ce qu’il a supposé parce que le fichier ne le dit pas.">
+    <meta property="og:site_name" content="Verbinal">
+    <meta property="og:url" content="https://verbinal.com/fr/blog/verbinal-1-4-3-macos">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Vos spectres, mesurés sur CANFAR&nbsp;: Verbinal pour macOS 1.4.3">
+    <meta name="twitter:description" content="Verbinal pour macOS 1.4.3 — la Visionneuse Spec pour les spectres 1D, et Analyse à distance&nbsp;: sept analyses dans votre propre session CANFAR, chaque résultat avec son σ.">
+    <meta name="twitter:image" content="/assets/blog/verbinal-1-4-3-macos-remote-analysis.png">
+
+    <link rel="canonical" href="https://verbinal.com/fr/blog/verbinal-1-4-3-macos">
+    <link rel="icon" type="image/svg+xml" href="/assets/verbinal-dark.svg">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/play_store_icon_512.png">
+    <link rel="apple-touch-icon" href="/assets/play_store_icon_512.png">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="alternate" hreflang="en" href="https://verbinal.com/blog/verbinal-1-4-3-macos">
+    <link rel="alternate" hreflang="fr" href="https://verbinal.com/fr/blog/verbinal-1-4-3-macos">
+    <link rel="alternate" hreflang="x-default" href="https://verbinal.com/blog/verbinal-1-4-3-macos">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-inner">
+        <a href="/fr/" class="logo">
+            <img src="/assets/verbinal-dark.svg" alt="Verbinal" width="36" height="36">
+            <span>Verbinal</span>
+        </a>
+        <div class="header-actions">
+            <nav class="nav">
+                <a href="/fr/#features">Fonctionnalités</a>
+                <a href="/fr/#platforms">Télécharger</a>
+                <a href="/fr/blog">Blogue</a>
+                <a href="/fr/docs">Documentation</a>
+                <a href="mailto:support@verbinal.com">Support</a>
+            </nav>
+            <!--LANGSWITCH--><div class="lang-switch" role="group" aria-label="Language / Langue"><a href="/blog/verbinal-1-4-3-macos" hreflang="en">EN</a><a href="/fr/blog/verbinal-1-4-3-macos" aria-current="page" hreflang="fr">FR</a></div><!--/LANGSWITCH-->
+        </div>
+    </div>
+</header>
+
+<section class="post-hero">
+    <div class="container">
+        <div class="doc-inner">
+            <a href="/fr/blog" class="post-back"><span aria-hidden="true">&lsaquo;</span> Tous les articles</a>
+            <div class="post-eyebrow">
+                <span class="tag">macOS 1.4.3</span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>Version</span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>29 novembre 2026</span>
+            </div>
+            <h1>Vos spectres, mesurés sur CANFAR&nbsp;: Verbinal pour macOS 1.4.3</h1>
+            <p class="post-lede">Verbinal ouvre maintenant vos spectres, et les mesure sur CANFAR. La <strong>Visionneuse Spec</strong> lit les spectres 1D de HST, de JWST, de SDSS, d’ESPaDOnS, de SPIRou, du JCMT et de vos propres tables, sans compte. <strong>Analyse à distance</strong> exécute sept analyses dans votre propre session CANFAR &mdash; ajustements de raies, moments, continuum, lignes de base, époques empilées, vitesses radiales et décalages vers le rouge par gabarit &mdash;, donne chaque valeur avec son σ, et garde chaque exécution dans un projet de votre stockage CANFAR. La <strong>1.4.3</strong> a été publiée sur le Mac App Store le 29 novembre.</p>
+            <div class="post-byline">
+                <span>Serhii Zautkin</span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>8 min de lecture</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<main class="doc post">
+    <div class="container">
+        <div class="doc-inner">
+            <article>
+                <p>La <a href="/fr/blog/verbinal-1-4-2-macos">1.4.2</a> a amené Verbinal sur le Mac App Store dans neuf pays et régions. La 1.4.3 est la première version consacrée à ce que l’on fait d’un spectre une fois qu’on l’a&nbsp;: le regarder, dire ce que son fichier passe sous silence, et le mesurer. Elle a été planifiée au grand jour, de <code>docs/plans/55-spec-viewer.md</code> à <code>69-remote-analysis-split.md</code> dans le dépôt&nbsp;; puis toute l’application a été testée, piste par piste, et ce que cela a trouvé a été corrigé (<code>74-qa-full-app.md</code> à <code>86-qa-84-fixes.md</code>). Elle demande <strong>macOS&nbsp;14.4</strong> ou version ultérieure, comme la 1.4.2, et c’est une mise à jour gratuite. Cette version est celle du Mac&nbsp;: Verbinal pour iPhone et iPad reste à la <a href="/fr/blog/verbinal-1-4-1-ios">1.4.1</a>.</p>
+
+                <figure class="post-figure">
+                    <img src="/assets/blog/verbinal-1-4-3-macos-home.png" alt="L’accueil de Verbinal pour macOS 1.4.3, application en anglais, connecté. La barre d’outils dit Verbinal, a CANFAR Science Platform Companion. Treize tuiles en rangées de cinq&nbsp;: Portal, Remote Compute, Storage, Remote Analysis (Analyse spectra on CANFAR, in projects) et Search&nbsp;; Research, FITS Viewer, Cube Viewer, Spec Viewer (Spectra, photometry &amp; SEDs) et Workflows&nbsp;; puis AI Guide, AI Assistant et Addons. La barre d’état affiche Idle et 1 assistant." width="2048" height="1280" loading="lazy">
+                    <figcaption>L’accueil à la 1.4.3, ici dans l’application en anglais&nbsp;: <strong>Analyse à distance</strong> à côté du Calcul à distance et du Stockage, la <strong>Visionneuse Spec</strong> à côté des visionneuses FITS et Cube, et la nouvelle ligne de la barre d’outils, «&nbsp;a CANFAR Science Platform Companion&nbsp;».</figcaption>
+                </figure>
+
+                <h2>La Visionneuse Spec</h2>
+                <p>La Visionneuse Spec est l’endroit où l’on ouvre et regarde des spectres. Elle fonctionne sans connexion. Ouvrez-la depuis sa tuile de l’accueil, ou par <strong>Aller&nbsp;&#9656; Visionneuse Spec</strong> (&#8984;9). Elle lit&nbsp;:</p>
+                <ul>
+                    <li>les spectres extraits de HST et de JWST (<code>x1d</code>) et les spectres SDSS, en tables FITS&nbsp;;</li>
+                    <li>les produits ESPaDOnS du CFHT, dont les rangées sont un spectre, et les fichiers <code>e</code> de SPIRou, avec leurs flux, longueurs d’onde et blaze, une rangée par ordre&nbsp;;</li>
+                    <li>les spectres du JCMT, l’axe tel que le fichier l’écrit et l’intensité en K sur l’échelle que nomme le fichier &mdash; jamais changée en flux, ce qui demanderait les rendements du télescope&nbsp;;</li>
+                    <li>les images à une dimension avec un axe de longueur d’onde, et vos propres tables CSV ou ECSV&nbsp;;</li>
+                    <li>chacun de ceux-ci compressé avec gzip.</li>
+                </ul>
+                <p>Un spectre s’ouvre depuis Rechercher, Recherche, le Stockage, la Visionneuse FITS ou un fichier. Depuis la Visionneuse Cube, <strong>Envoyer à la Visionneuse Spec</strong> envoie le spectre du pixel sondé, et un cercle ou une boîte envoie le spectre moyen des spaxels qu’il contient.</p>
+                <p><strong>Le graphique</strong> trace chaque point à chaque zoom, si bien qu’une raie étroite n’est jamais moyennée, avec la bande ±1σ de l’incertitude du fichier. L’axe se lit en Å, nm, µm, cm⁻¹, GHz, MHz ou keV, et le flux dans toute unité vers laquelle il se convertit, comme le Jy ou les magnitudes AB&nbsp;; quand le fichier donne une incertitude, le curseur lit σ et le S/B. Un spectre radio dont le fichier nomme le repos a un axe des vitesses en km/s, selon la convention radio ou optique, et en LSRK. <strong>Lisser</strong> &mdash; Hanning, boxcar ou gaussienne &mdash; est pour l’œil seulement&nbsp;: les données exportées et chaque mesure prennent le spectre tel qu’il a été lu.</p>
+                <p><strong>Raies</strong> superpose au spectre des raies connues, au décalage vers le rouge que vous tapez&nbsp;: nébuleuses et galaxies, absorption stellaire, raies ultraviolettes des quasars, hydrogène et hélium dans le proche infrarouge, et molécules et masers radio, d’après la liste de raies de SDSS, le NIST, la CDMS et Lovas. Les <strong>Marques</strong> nomment ce que vous trouvez &mdash; raies, bandes et étiquettes &mdash;, sont gardées avec le fichier, et se retrouvent par leur nom&nbsp;: «&nbsp;Ha&nbsp;» et «&nbsp;H alpha&nbsp;» trouvent tous deux Hα. <strong>Exporter&hellip;</strong> enregistre la figure exactement telle que le graphique la montre, ou les données en ECSV ou en CSV.</p>
+                <p><strong>Ce que le fichier ne dit pas.</strong> Chaque source dit ce que Verbinal a lu dans son fichier, et ce qu’il a supposé parce que le fichier le passe sous silence&nbsp;: air ou vide, le référentiel, l’unité de l’axe, la colonne d’erreurs. Vous pouvez dire ce que le fichier ne dit pas, ou dit à tort, et la source dit alors <em>Vous l’avez dit</em>. Ce que vous dites ne change jamais le fichier, et accompagne le fichier dans un projet, où chaque exécution sur lui dit qu’elle s’en est servie.</p>
+
+                <h2>Analyse à distance</h2>
+                <p>Analyse à distance est l’endroit où l’on mesure des spectres. Son écran est celui de la Visionneuse Spec, avec un projet, et chacune de ses analyses s’exécute sur CANFAR&nbsp;: dans votre propre session de calcul, sur votre allocation. Rien ne s’exécute sur le Mac. Ouvrez-la depuis sa tuile de l’accueil, ou avec &#8984;8, une fois connecté. Il y en a sept&nbsp;:</p>
+                <ul>
+                    <li><strong>Ajuster le profil de raie</strong> ajuste à une raie, dans une bande, une à trois composantes gaussiennes ou de Voigt et leur continuum.</li>
+                    <li><strong>Moments de raie</strong> mesure l’intensité intégrée, le centroïde et la dispersion d’une raie d’émission sur une fenêtre, sans supposer sa forme.</li>
+                    <li><strong>Normaliser le continuum</strong> ajuste le continuum sous un spectre, en laissant ses raies de côté, et divise le spectre par lui.</li>
+                    <li><strong>Ligne de base</strong> ajuste un polynôme aux canaux sans raie d’un spectre et le retranche, en donnant le rms de ce qui reste.</li>
+                    <li><strong>Empiler des époques</strong> place plusieurs spectres d’une même source sur une même grille et les combine.</li>
+                    <li><strong>Vitesse radiale</strong> mesure la vitesse de chaque spectre par rapport au premier, pour voir si la vitesse d’une étoile change.</li>
+                    <li><strong>Décalage vers le rouge par gabarit</strong> trouve le décalage vers le rouge d’un spectre d’après le quasar, la galaxie ou l’étoile de l’archive du CADC auquel il ressemble le plus.</li>
+                </ul>
+                <p><strong>Préparer&hellip;</strong> choisit l’image de calcul, met le code d’analyse de Verbinal dans votre stockage, vérifie le Python et les paquets de l’image, et calcule une réponse connue pour chaque analyse&nbsp;; une réponse fausse ne bloque que ce qu’elle concerne. Avant une exécution, Verbinal dit ce qu’il voit qui changerait le résultat &mdash; pas de colonne d’erreurs, air ou vide non précisé, spectres dans des référentiels différents &mdash;, avec un bouton pour changer le formulaire, ou pour dire ce que le fichier ne dit pas.</p>
+
+                <p class="pullquote">Rien n’est mesuré sur le Mac. Chaque analyse s’exécute dans votre propre session CANFAR, et chaque résultat dit d’abord ce qui pourrait clocher.</p>
+
+                <p><strong>Un résultat</strong> donne chaque valeur avec son σ et son unité, écrite avec les chiffres que son σ permet, et dit d’abord ce qui pourrait clocher, avec un moyen de corriger et de relancer. Le graphique montre le modèle, le continuum ou l’empilement par-dessus le spectre sur lequel l’analyse a tourné. <strong>Afficher le code</strong> donne un script Python qui reproduit les valeurs de l’exécution à partir de son propre spectre, de ses valeurs et de sa graine, et <strong>Ouvrir dans Calcul à distance</strong> le met dans l’éditeur, pour le modifier et l’exécuter vous-même.</p>
+                <p><strong>Les projets</strong> gardent spectres, images et tables de photométrie avec chaque exécution et tout ce avec quoi elle a tourné. Ils sont gardés dans votre stockage CANFAR, dans <code>Verbinal-Analysis/</code>, si bien qu’un projet s’ouvre sur tout Mac où vous vous connectez &mdash; ou sur ce Mac seulement, quand vous le choisissez. Un projet renvoie à chaque fichier là où il est&nbsp;: rien n’est déplacé ni copié, et <strong>Retirer du projet</strong> ne supprime jamais un fichier.</p>
+
+                <figure class="post-figure">
+                    <img src="/assets/blog/verbinal-1-4-3-macos-remote-analysis.png" alt="Analyse à distance dans Verbinal pour macOS 1.4.3, application en anglais. À gauche, le projet 16293-2422, avec un nuage à côté de son titre, et ses huit sources&nbsp;: des spectres de 16293-2422, de Bételgeuse et de Gl251, dont les spectres soustraits d’exécutions précédentes. Au centre, une table ECSV de Bételgeuse prise par ESPaDOnS, tracée en GHz avec sa bande ±1σ&nbsp;: une raie d’absorption profonde entre deux épaulements, avec les outils Move, Select Band et Mark Line au-dessus et la bande d’ensemble en dessous. À droite, l’onglet Source&nbsp;: lu comme ECSV, flux en fonction de la vitesse, σ de l’incertitude&nbsp;; 340 points&nbsp;; de −149,141 à 149,272 km/s&nbsp;; flux relatif&nbsp;; incertitude tirée du fichier&nbsp;; CFHT 3,6 m · ESPaDOnS&nbsp;; observé le 2012-09-26&nbsp;; R = 65 000&nbsp;; longueurs d’onde dans l’air, d’après le fichier&nbsp;; référentiel tel qu’observé, supposé&nbsp;; et une note&nbsp;: supposé, car le fichier ne le dit pas, le fichier ne nomme aucune unité de flux, affiché en relatif." width="2048" height="1280" loading="lazy">
+                    <figcaption>Analyse à distance à la 1.4.3, ici dans l’application en anglais&nbsp;: un projet gardé dans le stockage CANFAR, avec la raie Hα de Bételgeuse prise par ESPaDOnS à ±150&nbsp;km/s, affichée en GHz. Son volet <strong>Source</strong> dit ce qui a été lu, et ce qui a été supposé parce que le fichier ne le dit pas.</figcaption>
+                </figure>
+
+                <p>Analyse à distance demande un compte CADC avec accès à CANFAR. Le manuel a un chapitre pour chacune&nbsp;: <a href="https://docs.verbinal.com/fr/17-spec-viewer/" target="_blank" rel="noopener">Visionneuse Spec</a> et <a href="https://docs.verbinal.com/fr/18-remote-analysis/" target="_blank" rel="noopener">Analyse à distance</a>, avec chaque analyse, sa méthode, et ce que couvre son σ.</p>
+
+                <h2>Les fichiers là où ils vont</h2>
+                <ul>
+                    <li><strong>Les fichiers s’ouvrent dans la visionneuse qui leur convient,</strong> depuis Recherche, le Stockage, Rechercher ou le Finder. Recherche garde tous les fichiers d’une observation, et ouvre chacun.</li>
+                    <li><strong>Chaque figure dit d’où viennent ses données&nbsp;:</strong> l’observation du CADC, votre stockage, ou ce Mac.</li>
+                    <li><strong>Un seul Exporter</strong> pour les visionneuses FITS, Cube et Spec.</li>
+                    <li><strong>Les fichiers gzip s’ouvrent&nbsp;:</strong> <code>.fits.gz</code> et <code>.csv.gz</code>, reconnus à ce qu’ils contiennent, quel que soit leur nom.</li>
+                </ul>
+
+                <h2>Les catalogues depuis le miroir de votre choix</h2>
+                <p>VizieR et Sesame répondent maintenant depuis le CDS ou ses miroirs de CfA et d’IDIA, dans l’ordre que vous fixez dans <strong>Réglages&nbsp;&#9656; Points d’accès&nbsp;&#9656; Catalogues</strong>&nbsp;; NAOJ est dans la liste, désactivé. Vous pouvez ajouter votre propre miroir, en HTTPS, et vérifier chacun avec une vraie recherche en cône. Chaque réponse dit quel miroir l’a donnée.</p>
+
+                <h2>Partout</h2>
+                <ul>
+                    <li><strong>Chaque écran tient dans une fenêtre de 720 points de large,</strong> la moitié de l’écran d’un portable de 13 pouces&nbsp;: deux fenêtres Verbinal côte à côte.</li>
+                    <li><strong>Fichier&nbsp;&#9656; Tout exporter&hellip;</strong> (&#8679;&#8984;E) réunit tout ce qui est à vous&nbsp;: observations et notes, projets, marques, flux de travail et recherches.</li>
+                    <li><strong>Aide&nbsp;&#9656; Aide Verbinal</strong> ouvre le manuel sur <a href="https://docs.verbinal.com/fr/00-contents/" target="_blank" rel="noopener">docs.verbinal.com</a>, dans la langue de Verbinal.</li>
+                    <li><strong>&#8984;9</strong> ouvre la Visionneuse Spec et <strong>&#8984;8</strong> Analyse à distance. La Découverte d’images garde sa place dans le Portail et le menu Aller, sans raccourci.</li>
+                </ul>
+
+                <h2>Votre assistant IA</h2>
+                <p>Un assistant que vous connectez reçoit une cinquantaine de nouveaux outils, près de 280 en tout&nbsp;: il peut ouvrir un spectre, le marquer, lancer une analyse et garder l’exécution dans un projet, comme vous. Avant une exécution, il reçoit les mêmes avertissements que vous, et ce qui s’applique tout de suite et ce qui vous attend reste votre choix, type par type. <code>vizier_cone_search</code> dit quel miroir a répondu. Et <strong>Réglages&nbsp;&#9656; Agent IA&nbsp;&#9656; Diagnostic</strong> dit quand une autre copie de Verbinal est ouverte, que le pont d’un assistant pourrait joindre à sa place.</p>
+
+                <h2>Ce qui n’allait pas</h2>
+                <p>Toute l’application a été testée avant cette version, de QA&nbsp;76 à QA&nbsp;84, et de nombreux correctifs en sont issus. Voici ceux qui donnaient un résultat faux, dits simplement&nbsp;:</p>
+                <ul>
+                    <li><strong>Un fichier lu depuis le stockage pouvait être remplacé par un autre du même nom.</strong> Ils partageaient un seul dossier temporaire, sous leur simple nom&nbsp;; chacun a maintenant son propre dossier.</li>
+                    <li><strong>Le dernier mot d’un nom de cible était lu comme un rayon&nbsp;:</strong> «&nbsp;NGC 1275&nbsp;» aurait cherché sur 1275°. Un rayon après un nom demande maintenant son unité.</li>
+                    <li><strong>La vérification de ses fiches par Recherche échouait à chaque lancement,</strong> car le «&nbsp;je n’en ai aucune&nbsp;» de l’archive comptait comme une absence de réponse&nbsp;; et un «&nbsp;+&nbsp;» dans un identifiant partait tel quel, ce que le CADC lit comme une espace.</li>
+                    <li><strong>Une session terminée était traitée comme une session au travail,</strong> si bien que la supprimer attendait votre permission. Sa carte dit maintenant Expirée, et la supprimer s’applique tout de suite.</li>
+                    <li><strong>Un fichier texte nommé <code>.fits</code>, ou un fichier FITS tronqué, n’en disait rien.</strong> Un HDU de table dit maintenant qu’il est une table, et une image sans WCS qu’elle n’en a pas.</li>
+                    <li><strong>Sur un Mac en français, les types de session, les dates et les titres des flux de travail intégrés étaient en anglais.</strong></li>
+                    <li><strong><code>list_ui_targets</code> sur Réglages&nbsp;&#9656; Clients MCP fermait Verbinal.</strong></li>
+                </ul>
+                <p>Et les plus petits&nbsp;: le dernier onglet FITS, ou un cube seul, se ferme&nbsp;; les Réglages s’ouvrent sur l’écran de la fenêtre principale&nbsp;; la fenêtre surgissante d’Activité montre ses dernières lignes. La liste complète est dans le <a href="https://github.com/szautkin/canfar-macos/blob/v1.4.3/CHANGELOG.md" target="_blank" rel="noopener">CHANGELOG</a>.</p>
+                <p><strong>Connu sur macOS&nbsp;14 et&nbsp;15.</strong> Des tests sur macOS&nbsp;15, faits après que le Mac App Store a publié la 1.4.3, trouvent, à la plus petite largeur de fenêtre&nbsp;: le volet de détail de Recherche au-delà du bord de la fenêtre, le menu Science et étalonnage de Rechercher coupé, de petites commandes de la Visionneuse Spec et d’Analyse à distance de moins de 20 points de haut, et l’image d’une feuille pour un assistant qui n’est pas la feuille. Une prochaine version les corrige (<a href="https://github.com/szautkin/canfar-macos/blob/v1.4.3/docs/plans/89-macos-15-layout.md" target="_blank" rel="noopener">plan 89</a>).</p>
+
+                <h2>Confidentialité, code source, et comment l’obtenir</h2>
+                <p>La posture de confidentialité n’a pas bougé. Aucune analytique, aucune télémétrie, aucun serveur à Verbinal&nbsp;; vos identifiants restent dans le trousseau macOS, et l’application parle au CADC et à CANFAR en HTTPS &mdash; et à VizieR, à Sesame et aux autres archives d’où peut venir un fichier seulement quand vous les utilisez. Analyse à distance s’exécute dans votre propre session, et garde son code d’analyse, ses projets et ses exécutions dans votre propre stockage CANFAR &mdash; ou un projet sur ce Mac, quand vous le choisissez. Le <a href="https://docs.verbinal.com/fr/15-privacy/" target="_blank" rel="noopener">chapitre du manuel sur la confidentialité</a> nomme chacun d’eux.</p>
+                <p>Verbinal pour macOS est gratuit, libre et open source sous la <strong>Mozilla Public License 2.0</strong>, avec le code source complet et le journal des modifications sur <code>github.com/szautkin/canfar-macos</code>. Il est sur le Mac App Store en Afrique du Sud, en Allemagne, en Australie, au Canada, aux États-Unis, en France, en Nouvelle-Zélande, au Royaume-Uni et en Suède. Ailleurs, la <a href="https://github.com/szautkin/canfar-macos/releases/tag/v1.4.3" target="_blank" rel="noopener">page de la version 1.4.3 sur GitHub</a> propose la même version en <code>.dmg</code> et en <code>.zip</code> non signés, construits par l’intégration continue&nbsp;; vérifiez un téléchargement avec <code>shasum -a 256 -c checksums-sha256.txt</code>.</p>
+
+                <div class="post-cta">
+                    <h3>Obtenir Verbinal pour macOS 1.4.3</h3>
+                    <p>Gratuit, libre et open source sous MPL-2.0, sur le Mac App Store dans neuf pays et régions. macOS 14.4 ou version ultérieure&nbsp;; la recherche et les visionneuses FITS, Cube et Spec fonctionnent sans connexion.</p>
+                    <div class="post-cta-actions">
+                        <a href="https://apps.apple.com/app/verbinal/id6761290036" class="store-badge" target="_blank" rel="noopener">
+                            <img src="/assets/mac-app-store-badge.svg" alt="Télécharger sur le Mac App Store" width="200">
+                        </a>
+                        <a href="https://github.com/szautkin/canfar-macos" class="btn btn-outline btn-sm" target="_blank" rel="noopener">Code source</a>
+                    </div>
+                </div>
+
+            </article>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <div class="footer-logo">
+            <img src="/assets/verbinal-dark.svg" alt="Verbinal" width="28" height="28">
+            <span>Verbinal</span>
+        </div>
+        <p class="footer-copy">&copy; 2025&ndash;2026 Serhii Zautkin &middot; <a href="/fr/blog">Blogue</a> &middot; <a href="/fr/docs">Documentation</a> &middot; <a href="mailto:support@verbinal.com">Support</a> &middot; Les clients CANFAR sont open source sous MPL-2.0 et AGPL-3.0.</p>
+        <!--LANGSWITCH-FOOTER--><div class="lang-switch" role="group" aria-label="Language / Langue"><a href="/blog/verbinal-1-4-3-macos" hreflang="en">EN</a><a href="/fr/blog/verbinal-1-4-3-macos" aria-current="page" hreflang="fr">FR</a></div><!--/LANGSWITCH-FOOTER-->
+    </div>
+</footer>
+
+</body>
+</html>

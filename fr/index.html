@@ -48,12 +48,12 @@
 </head>
 <body>
 
-<script>try{var d=document.documentElement;if(localStorage.getItem('verbinal-macos-142-announce-dismissed')==='1')d.classList.add('announce-macos-hidden');if(localStorage.getItem('verbinal-ios-141-announce-dismissed')==='1')d.classList.add('announce-ios-hidden');if(localStorage.getItem('verbinal-windows-141-announce-dismissed')==='1')d.classList.add('announce-windows-hidden');if(localStorage.getItem('verbinal-ubuntu-144-announce-dismissed')==='1')d.classList.add('announce-ubuntu-hidden');if(localStorage.getItem('verbinal-omarchy-144-announce-dismissed')==='1')d.classList.add('announce-omarchy-hidden');}catch(e){}</script>
+<script>try{var d=document.documentElement;if(localStorage.getItem('verbinal-macos-143-announce-dismissed')==='1')d.classList.add('announce-macos-hidden');if(localStorage.getItem('verbinal-ios-141-announce-dismissed')==='1')d.classList.add('announce-ios-hidden');if(localStorage.getItem('verbinal-windows-141-announce-dismissed')==='1')d.classList.add('announce-windows-hidden');if(localStorage.getItem('verbinal-ubuntu-144-announce-dismissed')==='1')d.classList.add('announce-ubuntu-hidden');if(localStorage.getItem('verbinal-omarchy-144-announce-dismissed')==='1')d.classList.add('announce-omarchy-hidden');}catch(e){}</script>
 
 <div class="announce" id="announce-macos">
-    <a href="/fr/blog/verbinal-1-4-2-macos" class="announce-text">
+    <a href="/fr/blog/verbinal-1-4-3-macos" class="announce-text">
         <span class="announce-tag">Nouveau</span>
-        <span>Verbinal pour macOS 1.4.2 est arrivé &mdash; maintenant sur le Mac App Store dans neuf pays et régions, avec les services du CADC là où son registre l’indique et les Assistants connectés. Lire les notes</span>
+        <span>Verbinal pour macOS 1.4.3 est arrivé &mdash; la Visionneuse Spec ouvre vos spectres, et Analyse à distance les mesure sur CANFAR, dans votre propre session. Lire les notes</span>
         <span class="announce-arrow" aria-hidden="true">&rsaquo;</span>
     </a>
     <button type="button" class="announce-close" id="announce-macos-close" aria-label="Fermer l’annonce">&times;</button>
@@ -252,7 +252,7 @@
                 </div>
                 <h3>macOS</h3>
                 <p class="platform-tech">SwiftUI &middot; macOS 14.4+</p>
-                <p class="platform-desc">Application SwiftUI native. Sessions et calcul en lot avec GPU, recherche dans l’archive du CADC avec découpes, visionneuses FITS et de cubes 3D avec marques, spectres et export de figures, flux de travail de recherche, Calcul à distance, votre travail dans votre propre stockage CANFAR sur chaque Mac si vous le voulez, et un assistant IA facultatif que vous autorisez session par session. Identifiants dans le trousseau macOS. Sur le Mac App Store dans neuf pays et régions, pour les Mac Apple silicon et Intel.</p>
+                <p class="platform-desc">Application SwiftUI native. Sessions et calcul en lot avec GPU, recherche dans l’archive du CADC avec découpes, visionneuses FITS, de cubes 3D et de spectres avec marques et export de figures, Analyse à distance de vos spectres sur CANFAR, flux de travail de recherche, Calcul à distance, votre travail dans votre propre stockage CANFAR sur chaque Mac si vous le voulez, et un assistant IA facultatif que vous autorisez session par session. Identifiants dans le trousseau macOS. Sur le Mac App Store dans neuf pays et régions, pour les Mac Apple silicon et Intel.</p>
                 <div class="platform-actions">
                     <a href="https://apps.apple.com/app/verbinal/id6761290036" class="store-badge" target="_blank" rel="noopener">
                         <img src="/assets/mac-app-store-badge.svg" alt="Télécharger sur le Mac App Store" width="200">
@@ -324,7 +324,7 @@
     <div class="container">
         <div class="oss-content">
             <h2>Lire le manuel</h2>
-            <p>L’app Mac a maintenant son propre manuel, sur <a href="https://docs.verbinal.com/" target="_blank" rel="noopener">docs.verbinal.com</a>&nbsp;: tout ce que vous pouvez faire dans Verbinal pour macOS 1.4, écran par écran et sous forme de tâches &mdash; de votre première recherche dans l’archive aux visionneuses FITS et Cube, aux sessions et tâches en lot, au Stockage, au Calcul à distance et au travail avec un assistant IA. Il est en français et en anglais, et on peut y faire des recherches.</p>
+            <p>L’app Mac a maintenant son propre manuel, sur <a href="https://docs.verbinal.com/" target="_blank" rel="noopener">docs.verbinal.com</a>&nbsp;: tout ce que vous pouvez faire dans Verbinal pour macOS 1.4, écran par écran et sous forme de tâches &mdash; de votre première recherche dans l’archive aux visionneuses FITS, Cube et Spec, aux sessions et tâches en lot, au Stockage, au Calcul à distance, à l’Analyse à distance et au travail avec un assistant IA. Il est en français et en anglais, et on peut y faire des recherches.</p>
             <div class="docs-actions">
                 <a href="https://docs.verbinal.com/fr/00-contents/" class="btn btn-primary" target="_blank" rel="noopener">Ouvrir le manuel</a>
                 <a href="/fr/docs" class="btn btn-outline">Au sommaire</a>
@@ -426,7 +426,7 @@
             try { localStorage.setItem(key, '1'); } catch (e) {}
         });
     }
-    wire('announce-macos-close', 'announce-macos-hidden', 'verbinal-macos-142-announce-dismissed');
+    wire('announce-macos-close', 'announce-macos-hidden', 'verbinal-macos-143-announce-dismissed');
     wire('announce-windows-close', 'announce-windows-hidden', 'verbinal-windows-141-announce-dismissed');
     wire('announce-ubuntu-close', 'announce-ubuntu-hidden', 'verbinal-ubuntu-144-announce-dismissed');
     wire('announce-omarchy-close', 'announce-omarchy-hidden', 'verbinal-omarchy-144-announce-dismissed');
