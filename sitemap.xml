@@ -228,4 +228,40 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://verbinal.com/fr/verbinal-thought/privacy"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://verbinal.com/verbinal-thought/privacy"/>
   </url>
+  <url>
+    <loc>https://verbinal.com/verbinal-code</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verbinal.com/verbinal-code"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://verbinal.com/fr/verbinal-code"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verbinal.com/verbinal-code"/>
+  </url>
+  <url>
+    <loc>https://verbinal.com/fr/verbinal-code</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verbinal.com/verbinal-code"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://verbinal.com/fr/verbinal-code"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verbinal.com/verbinal-code"/>
+  </url>
+  <url>
+    <loc>https://verbinal.com/verbinal-code/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verbinal.com/verbinal-code/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://verbinal.com/fr/verbinal-code/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verbinal.com/verbinal-code/support"/>
+  </url>
+  <url>
+    <loc>https://verbinal.com/fr/verbinal-code/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verbinal.com/verbinal-code/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://verbinal.com/fr/verbinal-code/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verbinal.com/verbinal-code/support"/>
+  </url>
+  <url>
+    <loc>https://verbinal.com/verbinal-code/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verbinal.com/verbinal-code/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://verbinal.com/fr/verbinal-code/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verbinal.com/verbinal-code/privacy"/>
+  </url>
+  <url>
+    <loc>https://verbinal.com/fr/verbinal-code/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verbinal.com/verbinal-code/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://verbinal.com/fr/verbinal-code/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verbinal.com/verbinal-code/privacy"/>
+  </url>
 </urlset>
