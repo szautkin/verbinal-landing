@@ -1131,6 +1131,11 @@ a, button, .btn {
 }
 
 /* ── Secondary announcement bar (slim) ─────────────────────── */
+/* Two releases new at once: a line between their bars, so they read as two. */
+.announce:not(.announce-sub) + .announce:not(.announce-sub) {
+    border-top: 1px solid rgba(255, 255, 255, 0.22);
+}
+
 .announce-sub {
     background: var(--color-surface-2);
     color: var(--color-text);

@@ -48,7 +48,16 @@
 </head>
 <body>
 
-<script>try{var d=document.documentElement;if(localStorage.getItem('verbinal-macos-143-announce-dismissed')==='1')d.classList.add('announce-macos-hidden');if(localStorage.getItem('verbinal-ios-141-announce-dismissed')==='1')d.classList.add('announce-ios-hidden');if(localStorage.getItem('verbinal-windows-141-announce-dismissed')==='1')d.classList.add('announce-windows-hidden');if(localStorage.getItem('verbinal-ubuntu-144-announce-dismissed')==='1')d.classList.add('announce-ubuntu-hidden');if(localStorage.getItem('verbinal-omarchy-144-announce-dismissed')==='1')d.classList.add('announce-omarchy-hidden');}catch(e){}</script>
+<script>try{var d=document.documentElement;if(localStorage.getItem('verbinal-ios-143-announce-dismissed')==='1')d.classList.add('announce-ios-hidden');if(localStorage.getItem('verbinal-macos-143-announce-dismissed')==='1')d.classList.add('announce-macos-hidden');if(localStorage.getItem('verbinal-windows-141-announce-dismissed')==='1')d.classList.add('announce-windows-hidden');if(localStorage.getItem('verbinal-ubuntu-144-announce-dismissed')==='1')d.classList.add('announce-ubuntu-hidden');if(localStorage.getItem('verbinal-omarchy-144-announce-dismissed')==='1')d.classList.add('announce-omarchy-hidden');}catch(e){}</script>
+
+<div class="announce" id="announce-ios">
+    <a href="/fr/blog/verbinal-1-4-3-ios" class="announce-text">
+        <span class="announce-tag">Nouveau</span>
+        <span>Verbinal pour iPhone et iPad 1.4.3 est arrivé &mdash; Spec ouvre vos spectres, sans compte, avec le code même du Mac. Lire les notes</span>
+        <span class="announce-arrow" aria-hidden="true">&rsaquo;</span>
+    </a>
+    <button type="button" class="announce-close" id="announce-ios-close" aria-label="Fermer l’annonce">&times;</button>
+</div>
 
 <div class="announce" id="announce-macos">
     <a href="/fr/blog/verbinal-1-4-3-macos" class="announce-text">
@@ -57,15 +66,6 @@
         <span class="announce-arrow" aria-hidden="true">&rsaquo;</span>
     </a>
     <button type="button" class="announce-close" id="announce-macos-close" aria-label="Fermer l’annonce">&times;</button>
-</div>
-
-<div class="announce announce-sub" id="announce-ios">
-    <a href="/fr/blog/verbinal-1-4-1-ios" class="announce-text">
-        <span class="announce-tag">iPhone et iPad 1.4.1</span>
-        <span>Des visionneuses FITS et de cubes sans compte, et le Portail et le Calcul une fois connecté. Lire les notes</span>
-        <span class="announce-arrow" aria-hidden="true">&rsaquo;</span>
-    </a>
-    <button type="button" class="announce-close" id="announce-ios-close" aria-label="Fermer l’annonce">&times;</button>
 </div>
 
 <div class="announce announce-sub" id="announce-windows">
@@ -268,7 +268,7 @@
                 </div>
                 <h3>iOS</h3>
                 <p class="platform-tech">SwiftUI &middot; iOS et iPadOS 17+</p>
-                <p class="platform-desc">Application SwiftUI native pour iPhone et iPad, pour faire le point, revoir et vérifier loin de votre bureau. Des visionneuses FITS et de cubes sans compte, avec des fichiers ouverts par leur en-tête depuis Fichiers, Mail, AirDrop ou votre stockage&nbsp;; avec un compte CANFAR, le Portail, votre stockage et le Calcul. Identifiants dans le trousseau iOS. Sur l’App Store, sur la même page que l’application Mac.</p>
+                <p class="platform-desc">Application SwiftUI native pour iPhone et iPad, pour faire le point, revoir et vérifier loin de votre bureau. Des visionneuses FITS, de cubes et de spectres sans compte, avec des fichiers ouverts par leur en-tête depuis Fichiers, Mail, AirDrop ou votre stockage&nbsp;; avec un compte CANFAR, le Portail, votre stockage et le Calcul. Identifiants dans le trousseau iOS. Sur l’App Store, sur la même page que l’application Mac.</p>
                 <div class="platform-actions">
                     <a href="https://apps.apple.com/app/verbinal/id6761290036" class="store-badge" target="_blank" rel="noopener">
                         <img src="/assets/app-store-badge.svg" alt="Télécharger sur l’App Store" width="200">
@@ -430,7 +430,7 @@
     wire('announce-windows-close', 'announce-windows-hidden', 'verbinal-windows-141-announce-dismissed');
     wire('announce-ubuntu-close', 'announce-ubuntu-hidden', 'verbinal-ubuntu-144-announce-dismissed');
     wire('announce-omarchy-close', 'announce-omarchy-hidden', 'verbinal-omarchy-144-announce-dismissed');
-    wire('announce-ios-close', 'announce-ios-hidden', 'verbinal-ios-141-announce-dismissed');
+    wire('announce-ios-close', 'announce-ios-hidden', 'verbinal-ios-143-announce-dismissed');
 })();
 </script>
 
