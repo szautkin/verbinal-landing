@@ -253,6 +253,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://verbinal.com/verbinal-code/support"/>
   </url>
   <url>
+    <loc>https://verbinal.com/verbinal-code/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verbinal.com/verbinal-code/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://verbinal.com/fr/verbinal-code/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verbinal.com/verbinal-code/terms"/>
+  </url>
+  <url>
+    <loc>https://verbinal.com/fr/verbinal-code/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verbinal.com/verbinal-code/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://verbinal.com/fr/verbinal-code/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verbinal.com/verbinal-code/terms"/>
+  </url>
+  <url>
     <loc>https://verbinal.com/verbinal-code/privacy</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://verbinal.com/verbinal-code/privacy"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://verbinal.com/fr/verbinal-code/privacy"/>

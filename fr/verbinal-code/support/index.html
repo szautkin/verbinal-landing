@@ -13,7 +13,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aide et soutien — Verbinal Code</title>
-    <meta name="description" content="Aide, FAQ et dépannage pour Verbinal Code — votre dépôt comme un monde 3D, sur votre Mac. Écrivez à support@verbinal.com.">
+    <meta name="description" content="Aide, FAQ et dépannage pour Verbinal Code : ouvrir un projet, les très grands dépôts, et connecter un assistant de programmation IA selon vos règles. Écrivez à support@verbinal.com.">
     <meta name="author" content="Serhii Zautkin">
     <meta name="theme-color" content="#060a14">
     <link rel="icon" type="image/png" sizes="256x256" href="/assets/verbinal-code-icon-256.png">
@@ -39,6 +39,7 @@
             <a href="/fr/verbinal-code">Verbinal Code</a>
             <a href="/fr/verbinal-code/support">Support</a>
             <a href="/fr/verbinal-code/privacy">Confidentialité</a>
+            <a href="/fr/verbinal-code/terms">Conditions</a>
         </nav>
             <!--LANGSWITCH--><div class="lang-switch" role="group" aria-label="Language / Langue"><a href="/verbinal-code/support" hreflang="en">EN</a><a href="/fr/verbinal-code/support" aria-current="page" hreflang="fr">FR</a></div><!--/LANGSWITCH-->
         </div>
@@ -52,29 +53,93 @@
 <p>Cette traduction française est fournie à titre indicatif. En cas de divergence, la <a href="/verbinal-code/support">version anglaise</a> fait foi.</p>
 <p>Questions, signalements de bogues et suggestions sont les bienvenus.</p>
 <ul>
-<li><strong>Soutien&nbsp;:</strong> <a href="mailto:support@verbinal.com">support@verbinal.com</a></li>
-<li><strong>Confidentialité&nbsp;:</strong> <a href="/fr/verbinal-code/privacy">Politique de confidentialité</a></li>
+<li><strong>Courriel&nbsp;:</strong> <a href="mailto:support@verbinal.com">support@verbinal.com</a>. Dans l’app, <strong>Help&nbsp;&#9656; Report an Issue</strong> prépare un courriel qui indique déjà votre version.</li>
+<li><strong>Confidentialité&nbsp;:</strong> <a href="/fr/verbinal-code/privacy">Politique de confidentialité</a> &middot; <strong>Conditions&nbsp;:</strong> <a href="/fr/verbinal-code/terms">Conditions d’utilisation</a></li>
+<li><strong>Configuration requise&nbsp;:</strong> macOS 14 Sonoma ou version ultérieure, sur un Mac avec puce Apple.</li>
 </ul>
+
 <h2>Foire aux questions</h2>
 <h3>Que fait Verbinal Code&nbsp;?</h3>
-<p>Il transforme un dossier de code source en CodeWorld&nbsp;: un archipel 3D interactif des modules, fichiers et fonctions de votre projet, reliés par leurs dépendances &mdash; avec un éditeur intégré pour lire et modifier le code.</p>
+<p>Il transforme un dossier de code source en CodeWorld, un archipel 3D interactif. Chaque île est un module, chaque bâtiment un fichier, et les fonctions sont les personnages à l’intérieur, tous reliés par leurs dépendances. Un éditeur intégré vous permet de lire et de modifier le code. <strong>Help&nbsp;&#9656; What Verbinal Code Can Do&hellip;</strong> liste chaque commande.</p>
+
 <h3>Ai-je besoin de git&nbsp;?</h3>
-<p>Non. N’importe quel dossier de code s’ouvre sans lui. Si git est installé (il est fourni avec Xcode ou les outils de ligne de commande d’Apple), vous obtenez aussi les listes de fichiers exactes du dépôt et la chronologie de l’historique. Pour installer les outils, exécutez <code>xcode-select --install</code> dans Terminal.</p>
+<p>Non. N’importe quel dossier de code s’ouvre sans lui. Si git est installé, vous obtenez aussi les listes exactes des fichiers du dépôt et la chronologie History. git est fourni avec Xcode ou les outils de ligne de commande d’Apple&nbsp;; pour installer les outils, exécutez <code>xcode-select --install</code> dans Terminal.</p>
+
 <h3>Comment ouvrir un projet&nbsp;?</h3>
-<p>Choisissez <strong>File &rsaquo; Open Folder&hellip;</strong> ou glissez un dossier sur la fenêtre. Si vous choisissez un sous-dossier d’un dépôt git, l’app demande une fois l’accès au dossier principal du dépôt, où git conserve ses données.</p>
+<p>Choisissez <strong>File&nbsp;&#9656; Open Folder&hellip;</strong> ou glissez un dossier sur la fenêtre. Si vous choisissez un sous-dossier d’un dépôt git, l’app demande une fois l’accès au dossier principal du dépôt, où git conserve ses données.</p>
+
 <h3>Fonctionne-t-il avec de très grands dépôts&nbsp;?</h3>
-<p>Oui. Les grands dossiers ouvrent d’abord une partie de leurs fichiers&nbsp;; le bouton <strong>Show all</strong> de la bannière charge le reste. Au-delà de 60&nbsp;000 fichiers, les dossiers deviennent des îles et un aperçu de la structure apparaît en quelques secondes pendant le chargement. Dans un dépôt de cette taille, les liens d’appel sont propres à chaque île&nbsp;: ouvrez une île pour voir ses appels, et ouvrez de nouveau une grande île pour la diviser en sous-dossiers.</p>
+<p>Oui. Un grand dossier ouvre d’abord une partie de ses fichiers&nbsp;; le bouton <strong>Show all</strong> de la bannière charge tout le reste. Au-delà de 60&nbsp;000 fichiers, les dossiers deviennent des îles, et un aperçu de la structure apparaît en quelques secondes pendant que le reste se charge. Dans un dépôt de cette taille, les liens d’appel sont comptés île par île&nbsp;: ouvrez une île pour voir les appels qu’elle contient, et ouvrez de nouveau une grande île pour la diviser en sous-dossiers.</p>
+
 <h3>Où mes données sont-elles stockées&nbsp;? Sont-elles confidentielles&nbsp;?</h3>
-<p>Uniquement sur votre Mac. L’app n’a ni accès à Internet, ni compte, ni télémétrie. Consultez la <a href="/fr/verbinal-code/privacy">politique de confidentialité</a> pour savoir exactement ce qui est stocké et où.</p>
-<h3>Comment connecter un assistant de programmation IA (MCP)&nbsp;?</h3>
-<p>Ouvrez les <strong>Settings</strong> (Réglages) de l’app, activez l’intégration IA, cliquez sur <strong>Register with Claude Desktop</strong>, puis redémarrez Claude Desktop (d’autres clients MCP peuvent aussi être dirigés vers l’app). L’app doit être ouverte pour que l’assistant puisse la joindre. La connexion reste sur votre Mac.</p>
+<p>Uniquement sur votre Mac. L’app n’a ni accès à Internet, ni compte, ni télémétrie. La <a href="/fr/verbinal-code/privacy">politique de confidentialité</a> indique exactement ce qui est stocké, et où.</p>
+
+<h3>Comment connecter un assistant de programmation IA&nbsp;?</h3>
+<p>Choisissez <strong>Help&nbsp;&#9656; Connect an AI Agent&hellip;</strong>. L’app vous guide dans ces étapes&nbsp;:</p>
+<ol>
+<li>Activez <strong>Allow external AI agents</strong> (aussi dans Settings&nbsp;&#9656; AI Agent).</li>
+<li>Configurez votre assistant&nbsp;:
+<ul>
+<li><strong>Claude Desktop&nbsp;:</strong> dans Settings&nbsp;&#9656; MCP Clients, cliquez sur <strong>Register with Claude Desktop</strong>, accordez l’accès au dossier de configuration de Claude quand l’app vous le demande, puis redémarrez Claude Desktop.</li>
+<li><strong>Claude Code&nbsp;:</strong> copiez la commande affichée dans Settings&nbsp;&#9656; MCP Clients et exécutez-la dans Terminal.</li>
+<li><strong>OpenAI Codex, Cursor, Gemini CLI, Windsurf, VS Code&nbsp;:</strong> copiez l’extrait affiché pour votre assistant dans le fichier de réglages indiqué à côté.</li>
+</ul>
+</li>
+<li>Laissez Verbinal Code ouvert. L’assistant ne peut le joindre que pendant qu’il est ouvert.</li>
+</ol>
+<p>Quand l’assistant commence une session, Verbinal Code vous demande de l’autoriser.</p>
+
+<h3>Qu’est-ce qu’un assistant peut modifier sans me le demander&nbsp;?</h3>
+<p>Par défaut, un assistant peut faire ceci sans demander&nbsp;:</p>
+<ul>
+<li>arranger la disposition et les îles&nbsp;;</li>
+<li>ajouter des notes, des marques et des entrées de légende&nbsp;;</li>
+<li>ajouter de nouveaux fichiers au dépôt&nbsp;;</li>
+<li>retirer ce qu’un assistant a créé.</li>
+</ul>
+<p>Tout le reste vous attend dans <strong>Pending Changes</strong>, dont la modification du code, l’écrasement ou la suppression de code, le changement de projet et la modification des réglages de Verbinal Code.</p>
+<p>Regarder n’est pas modifier. Pendant une session, un assistant peut faire ceci sans approbation&nbsp;:</p>
+<ul>
+<li>déplacer la caméra&nbsp;;</li>
+<li>changer de panneau&nbsp;;</li>
+<li>changer la vue ou l’éclairage&nbsp;;</li>
+<li>pointer des commandes&nbsp;;</li>
+<li>mettre du texte dans votre presse-papiers pour que vous le colliez.</li>
+</ul>
+<p>Choisissez quelles modifications se font sans demander dans Settings&nbsp;&#9656; AI Agent&nbsp;&#9656; <em>What an assistant may do without asking</em>. Ce que chaque assistant reçoit comme consignes (votre AI Guide) ne change qu’avec votre approbation.</p>
+
+<h3>Comment voir ce qu’un assistant a fait&nbsp;?</h3>
+<ul>
+<li><strong>Pending Changes</strong> s’ouvre de lui-même quand une modification vous attend. Le robot de la barre d’outils indique combien attendent. Chaque modification dit quel assistant l’a demandée, ce qu’elle ferait et pourquoi.</li>
+<li><strong>Journaux de session&nbsp;:</strong> Settings&nbsp;&#9656; AI Agent&nbsp;&#9656; <strong>Show Session Logs&hellip;</strong> contient un journal par session&nbsp;: chaque appel, chaque modification et chaque décision. Vous pouvez les exporter en texte ou en JSON Lines. Les journaux sont gardés 10 jours.</li>
+<li><strong>Activity History</strong>, dans Settings&nbsp;&#9656; AI Agent, liste les modifications récentes des assistants.</li>
+<li>Ce qu’un assistant a créé (notes, slabs, marques, entrées de légende) porte un badge robot dans son panneau.</li>
+</ul>
+
+<h3>Comment arrêter un assistant&nbsp;?</h3>
+<p>Mettez fin à sa session dans Settings&nbsp;&#9656; AI Agent&nbsp;&#9656; Sessions (ou dans son journal de session), ou désactivez <strong>Allow external AI agents</strong>. Rien ne peut se connecter tant que c’est désactivé.</p>
+
 <h2>Dépannage</h2>
-<h3>Le projet s’est ouvert, mais sans historique</h3>
+<h3>Le projet s’est ouvert, mais sans History</h3>
 <p>git est introuvable&nbsp;; le dossier s’est donc ouvert comme un simple dossier. Installez Xcode ou les outils de ligne de commande (<code>xcode-select --install</code>), puis rouvrez le dossier.</p>
+
 <h3>Des fichiers ou dossiers sont absents</h3>
-<p>Les dossiers générés ou de dépendances (comme <code>node_modules</code> ou <code>build</code>) et les dossiers masqués sont ignorés par défaut&nbsp;; réaffichez-en un depuis le menu <strong>Skip Directories</strong> de la barre d’outils ou la liste <strong>Hidden islands</strong> du panneau Slabs. Une bannière vous indique aussi quand un grand dossier n’affiche qu’une partie de ses fichiers.</p>
-<h3>Les appelants indiquent «&nbsp;ouvrez l’île&nbsp;»</h3>
+<p>Les dossiers générés ou de dépendances (comme <code>node_modules</code> ou <code>build</code>) et les dossiers masqués sont ignorés par défaut. Pour en réafficher un, utilisez le menu <strong>Skip Directories</strong> de la barre d’outils ou la liste <strong>Hidden islands</strong> du panneau Slabs. Une bannière vous indique aussi quand un grand dossier n’affiche qu’une partie de ses fichiers.</p>
+
+<h3>Les appelants indiquent «&nbsp;open the island&nbsp;»</h3>
 <p>Dans les dépôts de plus de 60&nbsp;000 fichiers, les liens d’appel existent île par île. Développez l’île dans le panneau Bases et réessayez.</p>
+
+<h3>Mon assistant ne peut pas se connecter</h3>
+<p>Vérifiez ceci&nbsp;:</p>
+<ol>
+<li>Verbinal Code est ouvert, et <strong>Allow external AI agents</strong> est activé.</li>
+<li>Lancez <strong>Self-test</strong> dans Settings&nbsp;&#9656; MCP Clients&nbsp;&#9656; Verify. Il indique ce qui manque.</li>
+<li>Après l’enregistrement auprès de Claude Desktop, redémarrez Claude Desktop.</li>
+<li>Si l’app vous avertit que «&nbsp;<strong>another Verbinal Code is running</strong>&nbsp;», quittez l’autre copie et reconnectez l’assistant. Un assistant pourrait joindre l’autre copie au lieu de celle-ci.</li>
+</ol>
+
+<h3>Un assistant dit que sa modification ne s’est pas appliquée</h3>
+<p>Elle vous attend probablement dans Pending Changes. Appliquez-la ou rejetez-la là.</p>
 </div>
 </div>
 </main>
@@ -84,7 +149,7 @@
             <img src="/assets/verbinal-code-icon-256.png" alt="Verbinal Code" width="28" height="28" class="footer-app-icon">
             <span>Verbinal Code</span>
         </div>
-        <p class="footer-copy">&copy; 2026 Serhii Zautkin &middot; <a href="/fr/verbinal-code/privacy">Confidentialité</a> &middot; <a href="/fr/verbinal-code/support">Support</a> &middot; <a href="/fr/">verbinal.com</a></p>
+        <p class="footer-copy">&copy; 2026 Serhii Zautkin &middot; <a href="/fr/verbinal-code/privacy">Confidentialité</a> &middot; <a href="/fr/verbinal-code/terms">Conditions</a> &middot; <a href="/fr/verbinal-code/support">Support</a> &middot; <a href="/fr/">verbinal.com</a></p>
         <!--LANGSWITCH-FOOTER--><div class="lang-switch" role="group" aria-label="Language / Langue"><a href="/verbinal-code/support" hreflang="en">EN</a><a href="/fr/verbinal-code/support" aria-current="page" hreflang="fr">FR</a></div><!--/LANGSWITCH-FOOTER-->
     </div>
 </footer>

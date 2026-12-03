@@ -13,14 +13,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Verbinal Code — Votre code, vu comme un monde</title>
-    <meta name="description" content="Une app macOS native qui transforme n’importe quel dossier de code source en un monde 3D vivant à survoler, lire et modifier. Entièrement locale : aucun compte, aucune télémétrie, aucun accès à Internet.">
+    <meta name="description" content="Une app macOS native qui transforme n’importe quel dossier de code source en un monde 3D vivant à survoler, lire et modifier, avec votre assistant de programmation à vos côtés, selon vos règles. Aucun compte, aucune télémétrie, aucun accès à Internet.">
     <meta name="author" content="Serhii Zautkin">
     <meta name="theme-color" content="#060a14">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Verbinal Code — Votre code, vu comme un monde">
-    <meta property="og:description" content="Votre dépôt comme un monde 3D vivant — conçu pour les très grands dépôts, avec un véritable éditeur intégré. Entièrement local. Bientôt sur le Mac App Store.">
+    <meta property="og:description" content="Votre dépôt comme un monde 3D vivant — conçu pour les très grands dépôts, avec un véritable éditeur intégré et des assistants IA selon vos règles. Bientôt sur le Mac App Store.">
     <meta property="og:image" content="/assets/verbinal-code-icon-1024.png">
     <meta property="og:site_name" content="Verbinal">
 
@@ -47,6 +47,7 @@
             <a href="/fr/verbinal-code">Verbinal Code</a>
             <a href="/fr/verbinal-code/support">Support</a>
             <a href="/fr/verbinal-code/privacy">Confidentialité</a>
+            <a href="/fr/verbinal-code/terms">Conditions</a>
         </nav>
             <!--LANGSWITCH--><div class="lang-switch" role="group" aria-label="Language / Langue"><a href="/verbinal-code" hreflang="en">EN</a><a href="/fr/verbinal-code" aria-current="page" hreflang="fr">FR</a></div><!--/LANGSWITCH-->
         </div>
@@ -58,11 +59,13 @@
 <img src="/assets/verbinal-code-icon-256.png" alt="Icône de Verbinal Code" class="vt-hero-icon" width="96" height="96">
 <h1>Verbinal Code</h1>
 <p class="vt-tagline">Votre code, vu comme un monde</p>
-<p class="vt-lede">Une app Mac native qui transforme n’importe quel dossier de code source en CodeWorld &mdash; un archipel 3D vivant où l’architecture que vous imaginez habituellement devient un lieu que vous pouvez survoler, lire et modifier.</p>
+<p class="vt-lede">Une app Mac native qui transforme n’importe quel dossier de code source en CodeWorld, un archipel 3D vivant. L’architecture que vous ne faites d’habitude qu’imaginer devient un lieu que vous pouvez survoler, lire et modifier. Votre assistant de programmation peut y travailler à vos côtés, selon vos règles.</p>
 <div class="vt-cta">
 <span class="coming-soon"><span class="cs-dot"></span>Bientôt sur le Mac App Store</span>
 <p class="vt-meta-links">
 <span>macOS 14 ou version ultérieure</span>
+<span aria-hidden="true">&middot;</span>
+<span>Mac avec puce Apple</span>
 <span aria-hidden="true">&middot;</span>
 <a href="/fr/verbinal-code/support">Aide et FAQ</a>
 <span aria-hidden="true">&middot;</span>
@@ -77,11 +80,11 @@
 <div class="vt-narrow">
 <h2 class="section-title vt-left">Comment ça marche</h2>
 <ul class="vt-steps">
-<li><strong>Ouvrez n’importe quel dossier de code</strong> &mdash; un dépôt git ou un simple dossier. git est facultatif.</li>
-<li><strong>Regardez-le s’assembler</strong> en archipel&nbsp;: les modules deviennent des îles, leurs fichiers s’y dressent, et des liens montrent ce qui dépend de quoi.</li>
+<li><strong>Ouvrez n’importe quel dossier de code&nbsp;:</strong> un dépôt git ou un simple dossier. git est facultatif.</li>
+<li><strong>Regardez-le s’assembler</strong> en archipel. Les modules deviennent des îles, leurs fichiers s’y dressent, et des liens montrent ce qui dépend de quoi.</li>
 <li><strong>Ouvrez une île</strong> pour voir les appels qu’elle contient, ou sélectionnez des fichiers pour les lire et les modifier côte à côte.</li>
 <li><strong>Parcourez l’historique</strong> (avec git) et regardez le monde se reconstruire à n’importe quel commit.</li>
-<li><strong>Laissez votre agent de programmation voir ce que vous voyez</strong> grâce à une interface MCP locale facultative &mdash; uniquement sur votre Mac.</li>
+<li><strong>Amenez votre assistant de programmation.</strong> Claude, Codex, Cursor ou tout client MCP peut voir ce que vous voyez, vous montrer des choses et proposer des modifications que vous approuvez.</li>
 </ul>
 </div>
 </div>
@@ -95,29 +98,45 @@
 <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
 </div>
 <h3>La structure d’un coup d’œil</h3>
-<p>Les modules deviennent des îles, les importations des liens entre elles&nbsp;; les carrefours partagés, les paquets externes et les canaux vers l’extérieur montrent comment tout s’emboîte. Orbitez, sélectionnez et survolez comme dans un jeu de stratégie.</p>
+<p>Les modules deviennent des îles, et les importations, les liens entre elles. Les carrefours partagés, les paquets externes et les canaux vers l’extérieur montrent comment tout s’emboîte. Orbitez, sélectionnez et survolez comme dans un jeu de stratégie.</p>
 </div>
 <div class="feature-card">
 <div class="feature-icon">
 <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
 </div>
 <h3>Conçu pour les très grands dépôts</h3>
-<p>Un dépôt d’un demi-million de fichiers montre sa forme en quelques secondes, dessinée à partir de l’index de git avant même la lecture d’un fichier. Dans les grands dépôts, chaque dossier devient une île&nbsp;; ouvrez-en une pour voir ses appels, et descendez dans ses sous-dossiers aussi loin que nécessaire. Les plus petits projets reçoivent des îles déduites des dépendances réelles du code.</p>
+<p>Un dépôt d’un demi-million de fichiers montre sa forme en quelques secondes, dessinée à partir de l’index de git avant même la lecture d’un fichier. Dans les grands dépôts, chaque dossier devient une île&nbsp;: ouvrez-en une pour voir les appels qu’elle contient, et descendez dans ses sous-dossiers aussi loin que nécessaire. Les plus petits projets reçoivent des îles déduites de la façon dont le code dépend de lui-même.</p>
 </div>
 <div class="feature-card">
 <div class="feature-icon">
 <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
 </div>
 <h3>Un véritable éditeur intégré</h3>
-<p>Coloration syntaxique et repérage des erreurs de syntaxe pour de nombreux langages, recherche dans tout le projet, accès à une définition ou à ses appelants, et des refactorisations que vous prévisualisez avant de les appliquer&nbsp;: renommage selon la portée, extraction de fonction et déplacement d’une fonction vers un autre fichier.</p>
+<p>Coloration syntaxique et repérage des erreurs de syntaxe pour de nombreux langages, recherche dans tout le projet, et accès à une définition ou à ses appelants. Les refactorisations montrent un aperçu avant de s’appliquer&nbsp;: renommage selon la portée, extraction de fonction et déplacement d’une fonction vers un autre fichier.</p>
 </div>
 <div class="feature-card">
 <div class="feature-icon">
 <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
 </div>
 <h3>Confidentiel par conception</h3>
-<p>Aucun compte, aucune télémétrie et aucun accès à Internet. L’app ne lit que le dossier que vous choisissez, dans le bac à sable de macOS. Votre code ne quitte jamais votre Mac.</p>
+<p>Aucun compte, aucune télémétrie et aucun accès à Internet. L’app ne lit que le dossier que vous choisissez, dans le bac à sable de macOS. Verbinal Code n’envoie votre code nulle part.</p>
 </div>
+</div>
+</div>
+</section>
+
+<section class="vt-section">
+<div class="container">
+<div class="vt-narrow">
+<h2 class="section-title vt-left">Des assistants IA, selon vos règles</h2>
+<p>Activez la connexion, et votre assistant de programmation se joint à l’app par un canal MCP local, sur votre Mac&nbsp;:</p>
+<ul class="vt-steps">
+<li><strong>Vous autorisez chaque session.</strong> Rien ne se connecte tant que vous n’avez pas dit oui.</li>
+<li><strong>Vous fixez les règles.</strong> Les modifications du code vous attendent dans Pending Changes jusqu’à ce que vous les appliquiez. Vous décidez quels types de modifications peuvent se faire sans vous demander.</li>
+<li><strong>Chaque étape est consignée.</strong> Chaque appel et chaque modification sont enregistrés avec la raison donnée par l’assistant, dans des journaux de session que vous pouvez lire, exporter ou supprimer.</li>
+<li><strong>Il vous montre aussi.</strong> L’assistant peut pointer des commandes à l’écran pendant qu’il les explique.</li>
+<li><strong>Il suit votre AI Guide,</strong> les consignes permanentes que vous écrivez pour chaque assistant.</li>
+</ul>
 </div>
 </div>
 </section>
@@ -126,13 +145,15 @@
 <div class="container">
 <div class="vt-narrow vt-center">
 <h2 class="section-title">Une app Mac native</h2>
-<p class="section-subtitle">Conçue en Swift, SwiftUI et Metal &mdash; sans Electron ni enveloppe web. Nécessite macOS 14 ou version ultérieure.</p>
+<p class="section-subtitle">Conçue en Swift, SwiftUI et Metal, sans Electron ni enveloppe web. Nécessite macOS 14 ou version ultérieure sur un Mac avec puce Apple.</p>
 <div class="vt-cta">
 <span class="coming-soon"><span class="cs-dot"></span>Bientôt sur le Mac App Store</span>
 <p class="vt-meta-links">
 <a href="/fr/verbinal-code/support">Aide et FAQ</a>
 <span aria-hidden="true">&middot;</span>
 <a href="/fr/verbinal-code/privacy">Politique de confidentialité</a>
+<span aria-hidden="true">&middot;</span>
+<a href="/fr/verbinal-code/terms">Conditions d’utilisation</a>
 <span aria-hidden="true">&middot;</span>
 <a href="mailto:support@verbinal.com">support@verbinal.com</a>
 </p>
@@ -146,7 +167,7 @@
             <img src="/assets/verbinal-code-icon-256.png" alt="Verbinal Code" width="28" height="28" class="footer-app-icon">
             <span>Verbinal Code</span>
         </div>
-        <p class="footer-copy">&copy; 2026 Serhii Zautkin &middot; <a href="/fr/verbinal-code/privacy">Confidentialité</a> &middot; <a href="/fr/verbinal-code/support">Support</a> &middot; <a href="/fr/">verbinal.com</a></p>
+        <p class="footer-copy">&copy; 2026 Serhii Zautkin &middot; <a href="/fr/verbinal-code/privacy">Confidentialité</a> &middot; <a href="/fr/verbinal-code/terms">Conditions</a> &middot; <a href="/fr/verbinal-code/support">Support</a> &middot; <a href="/fr/">verbinal.com</a></p>
         <!--LANGSWITCH-FOOTER--><div class="lang-switch" role="group" aria-label="Language / Langue"><a href="/verbinal-code" hreflang="en">EN</a><a href="/fr/verbinal-code" aria-current="page" hreflang="fr">FR</a></div><!--/LANGSWITCH-FOOTER-->
     </div>
 </footer>

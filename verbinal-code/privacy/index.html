@@ -13,7 +13,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy — Verbinal Code</title>
-    <meta name="description" content="Privacy policy for Verbinal Code: no internet access, no account, no telemetry. The developer collects no data; your code stays on your Mac.">
+    <meta name="description" content="Privacy policy for Verbinal Code: no internet access, no account, no telemetry. The developer collects no data, and the app never sends your code anywhere.">
     <meta name="author" content="Serhii Zautkin">
     <meta name="theme-color" content="#060a14">
     <link rel="icon" type="image/png" sizes="256x256" href="/assets/verbinal-code-icon-256.png">
@@ -38,6 +38,7 @@
             <a href="/verbinal-code">Verbinal Code</a>
             <a href="/verbinal-code/support">Support</a>
             <a href="/verbinal-code/privacy">Privacy</a>
+            <a href="/verbinal-code/terms">Terms</a>
         </nav>
             <!--LANGSWITCH--><div class="lang-switch" role="group" aria-label="Language / Langue"><a href="/verbinal-code/privacy" aria-current="page" hreflang="en">EN</a><a href="/fr/verbinal-code/privacy" hreflang="fr">FR</a></div><!--/LANGSWITCH-->
         </div>
@@ -48,56 +49,117 @@
 <div class="container">
 <div class="doc-inner">
 <h1>Privacy Policy for Verbinal Code</h1>
-<p class="doc-meta">Last updated: 2026-11-30</p>
-<p>Verbinal Code is a native macOS app that turns a folder of source code into an interactive 3D world, with a built-in code editor. It runs on your Mac and keeps your code on your Mac. This policy explains, in plain English, exactly what happens to your data &mdash; and what does not.</p>
-<p class="lede">The short version: <strong>Verbinal Code makes no internet connections at all, and the developer collects no data about you.</strong> Everything the app reads or creates stays on your device.</p>
+<p class="doc-meta">Last updated: 2026-12-02</p>
+<p>Verbinal Code is a native macOS app that turns a folder of source code into an interactive 3D world, with a built-in code editor and an optional, local connection for AI coding assistants. It runs on your Mac and keeps your code on your Mac. This policy explains, in plain English, what happens to your data and what does not.</p>
+<p class="lede"><strong>The short version:</strong> Verbinal Code makes no internet connections, and the developer collects no data about you. What the app stores stays on your device. If you connect an AI coding assistant, that assistant can read the project you have open. If the assistant uses an online service, it can send what it reads to that service, under the assistant's own terms. Verbinal Code never sends your code anywhere itself.</p>
 
 <h2>What the developer collects</h2>
-<p><strong>Nothing.</strong> There is no developer-operated server, no account, and no way for your code, your files, or information about how you use the app to reach us.</p>
+<p><strong>Nothing.</strong> There is no developer-operated server and no account. Nothing about your code, your files or how you use the app ever reaches us.</p>
 <ul>
 <li><strong>No internet access.</strong> The app does not request the macOS sandbox permission to make network connections, so it cannot reach the internet.</li>
 <li><strong>No analytics, telemetry or usage tracking</strong> of any kind.</li>
-<li><strong>No advertising</strong> and no ad identifiers.</li>
-<li><strong>No third-party analytics, attribution, or crash-reporting SDKs.</strong></li>
+<li><strong>No advertising</strong> and no advertising identifiers.</li>
+<li><strong>No third-party analytics, attribution or crash-reporting SDKs.</strong></li>
 <li><strong>No cross-app or cross-site tracking.</strong></li>
 </ul>
-<p>This is reflected in the app's privacy manifest, which declares no tracking and no collected data types.</p>
+<p>The app's privacy manifest says the same: it declares no tracking and no collected data types.</p>
 
 <h2>Your files</h2>
-<p>Verbinal Code works on the folder <em>you</em> choose &mdash; through the standard Open panel, drag-and-drop, or Open With. macOS's App Sandbox lets the app read and write only inside that folder (and its own container); the app remembers your choice so it can reopen the folder next time.</p>
+<p>Verbinal Code works on the folder you choose, through <strong>File&nbsp;&#9656; Open Folder&hellip;</strong>, drag-and-drop or Open With. The macOS App Sandbox lets the app read and write only inside that folder and inside the app's own container. The app remembers your choice so it can reopen the folder next time.</p>
 <ul>
-<li>The app <strong>reads</strong> the folder to draw the visualization and to show files in the editor.</li>
-<li>It <strong>writes</strong> to your files only when you save an edit (or turn on auto-save), or when you apply a refactoring you have previewed.</li>
-<li>If git is installed on your Mac (from Xcode or Apple's Command Line Tools), the app runs it to read the repository &mdash; file lists and history, using read-only commands. No git or other program is downloaded or bundled.</li>
+<li>The app reads the folder to draw the 3D world and to show files in the editor.</li>
+<li>It writes to your files only:
+<ul>
+<li>when you save an edit, or when auto-save is on;</li>
+<li>when you apply a refactoring you have previewed;</li>
+<li>when an AI coding assistant you connected makes a change your settings allow, or one you approve (see below).</li>
+</ul>
+</li>
+<li>If git is installed on your Mac (it comes with Xcode or Apple's Command Line Tools), the app runs it with read-only commands to read the repository's file list and history. The app neither bundles nor downloads git or any other program.</li>
 </ul>
 
 <h2>Data stored on your device</h2>
 <ul>
-<li><strong>Per-project data</strong> &mdash; your island layout, notes, marks and a cache of the analysis &mdash; is stored inside the app's sandbox container (under <code>~/Library/Containers/</code>).</li>
-<li><strong>Optional in-repository layout:</strong> if you choose to store a project's layout in the repository, the app writes a small <code>.verbinal-code</code> folder inside that project (your layout and file marks), so you can commit and share it. This is off unless you turn it on &mdash; or unless the project already contains that folder (for example, committed by a teammate), in which case the app keeps it up to date.</li>
-<li><strong>Preferences</strong> (for example, appearance and panel settings) are stored as standard macOS app settings.</li>
-<li><strong>Exports</strong> are written only to the location you choose in the save dialog.</li>
+<li><strong>Per-project data</strong> stays in the app's sandbox container (under <code>~/Library/Containers/</code>). It covers your island layout, notes, marks, a cache of the analysis, and a record of which items an AI coding assistant made.</li>
+<li><strong>Optional in-repository layout.</strong> If you turn on <strong>Store layout in repo</strong>, the app writes a small <code>.verbinal-code</code> folder into the project with your layout and file marks, so you can commit and share them. This is off until you turn it on. If the project already contains that folder (for example, a teammate committed it), the app keeps it up to date.</li>
+<li><strong>Preferences</strong>, such as appearance and panel settings, are stored as standard macOS app settings.</li>
+<li><strong>Exports</strong> you make are written only where you choose in the save dialog. A session log an assistant exports stays in the app's container.</li>
 </ul>
-<p>None of this leaves your device on its own: no sync, no cloud backup, no upload.</p>
+<p>None of this leaves your device on its own. There is no sync, no cloud backup and no upload.</p>
 
-<h2>Optional local connection for AI coding assistants (MCP)</h2>
-<p>Verbinal Code can optionally let other apps on the same Mac &mdash; for example, an AI coding assistant &mdash; connect to it through a local, on-device channel (a Unix-domain socket inside the app's shared container). This is <strong>off by default</strong> and starts only if you turn it on. A connected tool can look at the visualization and read the project you have open; the tools that would change files are not available in normal use.</p>
-<p>The connection itself is entirely local and sends nothing over the internet. If you connect an assistant that uses an online service, what that assistant does with the information it reads is governed by that assistant's own privacy policy. If you choose &ldquo;Register with Claude Desktop&rdquo;, the app asks you to grant access to that app's configuration folder and adds one entry to its configuration file (keeping a backup copy); nothing is written there without your explicit grant.</p>
+<h2>AI coding assistants (optional, on your Mac)</h2>
+<p>Verbinal Code can let an AI coding assistant on the same Mac, such as Claude Desktop, Claude Code, Codex or Cursor, connect to it through the Model Context Protocol (MCP). The connection is a local channel inside the app's shared container (a Unix-domain socket). It is not a network connection.</p>
+<ul>
+<li><strong>Off by default.</strong> Nothing can connect until you turn on <strong>Allow external AI agents</strong> in Settings&nbsp;&#9656; AI Agent.</li>
+<li><strong>You allow each session.</strong> Every assistant has to ask for a session first, and you choose Allow or Deny. A session lasts until you end it or until it has made no calls for a set time (one hour unless you change it).</li>
+<li><strong>What a connected assistant can do.</strong> It can:
+<ul>
+<li>see the 3D world and the app's controls;</li>
+<li>read the files of the project you have open;</li>
+<li>take pictures of the app's own windows (never anything else on your screen);</li>
+<li>change the view as a click would (move the camera, open panels, change the lighting) and point at controls;</li>
+<li>put text on your clipboard for you to paste, such as a path or a command;</li>
+<li>make changes, within the limits you set.</li>
+</ul>
+<p>Viewing, pointing and copying to the clipboard are not changes, so they need no approval during a session.</p>
+<p>Some kinds of change apply at once by default: layout and islands; notes, marks and legend; new files in the repository; and removing what an assistant made. Every other kind waits in <strong>Pending Changes</strong> until you apply or reject it, including editing code, overwriting or deleting code, switching projects and changing Verbinal Code's settings (such as auto-save or which folders are skipped). You choose which kinds may go ahead without asking in Settings&nbsp;&#9656; AI Agent. Every change carries the assistant's stated reason, and assistant-made items are marked as such in the app.</p>
+</li>
+<li><strong>Where your code can go.</strong> The connection itself never leaves your Mac. But an assistant that runs on an online service may send what it reads to that service: code, file names, pictures of the app's windows and its session log. That data is handled under the assistant's own terms and privacy policy, not this one. Verbinal Code cannot see or control what an assistant does with what it reads.</li>
+<li><strong>Text you write for assistants.</strong> The app gives every connected assistant:
+<ul>
+<li>your AI Guide (the guides and standing instructions you write in Settings&nbsp;&#9656; AI Agent&nbsp;&#9656; Show AI Guide&hellip;);</li>
+<li>any instructions you set for a session.</li>
+</ul>
+</li>
+</ul>
+
+<h3>Records of what assistants did, kept on your Mac</h3>
+<p>So you can always see what an assistant did, the app keeps the following in its container:</p>
+<ul>
+<li><strong>Session logs.</strong> There is one log per session. It holds:
+<ul>
+<li>the name and purpose the assistant gave, and the app that connected it;</li>
+<li>the instructions the session was given;</li>
+<li>each call, each change and its reason, and your decisions.</li>
+</ul>
+<p>Logs are kept for 10 days and 10&nbsp;MB in total. A session that is still open keeps its log. Read, export or delete logs in Settings&nbsp;&#9656; AI Agent&nbsp;&#9656; Show Session Logs&hellip;. An assistant can read the log of its own session. It can list the other logs (who, when, how many calls), but it cannot read what is in them.</p>
+</li>
+<li><strong>Activity History.</strong> This is a short list of what assistants changed, newest first, at most 200 entries. You can clear it in Settings&nbsp;&#9656; AI Agent.</li>
+<li><strong>Pending Changes.</strong> These are changes waiting for your decision, which may include proposed code. Each one stays until you apply or reject it.</li>
+<li><strong>Allowed sessions</strong>, so that an assistant you allowed can carry on after the app restarts, until the session ends.</li>
+<li><strong>The macOS system log.</strong> For each assistant call, the app writes one line: the tool, the outcome, how long it took and a fingerprint (hash) of the arguments. The line never includes the arguments or any file contents. The system log stays on your Mac under macOS's own rules.</li>
+</ul>
+
+<h3>Registering Verbinal Code with an assistant</h3>
+<ul>
+<li><strong>Claude Desktop.</strong> If you click <strong>Register with Claude Desktop</strong>, the app asks you to grant access to Claude's configuration folder. It then adds one entry to that folder's configuration file, after saving a backup of the file. Nothing is written there without your grant.</li>
+<li><strong>Other assistants</strong> (Claude Code, OpenAI Codex, Cursor, Gemini CLI, Windsurf, VS Code). The app shows you a command or settings snippet to copy. It does not edit their files.</li>
+</ul>
+
+<h2>Links, email and crash reports</h2>
+<ul>
+<li><strong>Help, Privacy Policy and the Claude download page</strong> open in your web browser, and <strong>Report an Issue</strong> opens a new email in your mail app with the app's version in the subject. The browser or mail app makes those connections, not Verbinal Code.</li>
+<li><strong>If you email us</strong>, we receive your email address and what you write. We use them only to answer you.</li>
+<li><strong>Crash reports.</strong> If you chose in macOS to share crash data with app developers (System Settings&nbsp;&#9656; Privacy &amp; Security&nbsp;&#9656; Analytics &amp; Improvements), Apple may give the developer crash reports for this app. They come from Apple, under Apple's privacy policy. The app contains no crash reporter of its own.</li>
+<li><strong>This website.</strong> This policy covers the app. The verbinal.com website, including this page, uses Google Analytics to count visits. That is separate from the app, which contains no analytics.</li>
+</ul>
 
 <h2>Your choices</h2>
 <ul>
-<li><strong>Delete your data:</strong> deleting the app and its container removes everything it stored, including the folder permissions it remembered. A <code>.verbinal-code</code> folder in a repository is an ordinary folder you can delete.</li>
-<li><strong>Stop the local connection:</strong> turn the AI integration off in Settings at any time.</li>
+<li><strong>Stop assistants.</strong> Turn off <strong>Allow external AI agents</strong> at any time, end a session, or deny one that asks.</li>
+<li><strong>Choose what needs your approval</strong> in Settings&nbsp;&#9656; AI Agent. Code edits ask by default.</li>
+<li><strong>Delete the records.</strong> Delete one session log or all closed logs, and clear Activity History.</li>
+<li><strong>Delete everything.</strong> Deleting the app and its container (<code>~/Library/Containers/</code>) removes everything it stored, including the folder permissions it remembered. A <code>.verbinal-code</code> folder in a repository is an ordinary folder you can delete. To undo a Claude Desktop registration, remove the Verbinal Code entry from Claude's configuration, or restore the backup next to it.</li>
 </ul>
 
 <h2>Children</h2>
-<p>Verbinal Code is a developer tool intended for general audiences and is not directed at children. The developer does not knowingly collect any personal information from anyone, including children &mdash; because the developer collects no personal information at all.</p>
+<p>Verbinal Code is a developer tool for general audiences and is not directed at children. The developer collects no personal information from anyone, including children.</p>
 
 <h2>Changes to this policy</h2>
-<p>If this policy changes, we will update this page and revise the &ldquo;Last updated&rdquo; date above. Material changes will be reflected here before they take effect.</p>
+<p>If this policy changes, we will update this page and its &ldquo;Last updated&rdquo; date. Material changes will appear here before they take effect.</p>
 
 <h2>Contact</h2>
-<p>Questions about this policy or the app's privacy practices can be sent to <a href="mailto:support@verbinal.com">support@verbinal.com</a>.</p>
+<p>Questions about this policy or the app's privacy practices: <a href="mailto:support@verbinal.com">support@verbinal.com</a>.</p>
 </div>
 </div>
 </main>
@@ -107,7 +169,7 @@
             <img src="/assets/verbinal-code-icon-256.png" alt="Verbinal Code" width="28" height="28" class="footer-app-icon">
             <span>Verbinal Code</span>
         </div>
-        <p class="footer-copy">&copy; 2026 Serhii Zautkin &middot; <a href="/verbinal-code/privacy">Privacy</a> &middot; <a href="/verbinal-code/support">Support</a> &middot; <a href="/">verbinal.com</a></p>
+        <p class="footer-copy">&copy; 2026 Serhii Zautkin &middot; <a href="/verbinal-code/privacy">Privacy</a> &middot; <a href="/verbinal-code/terms">Terms</a> &middot; <a href="/verbinal-code/support">Support</a> &middot; <a href="/">verbinal.com</a></p>
         <!--LANGSWITCH-FOOTER--><div class="lang-switch" role="group" aria-label="Language / Langue"><a href="/verbinal-code/privacy" aria-current="page" hreflang="en">EN</a><a href="/fr/verbinal-code/privacy" hreflang="fr">FR</a></div><!--/LANGSWITCH-FOOTER-->
     </div>
 </footer>

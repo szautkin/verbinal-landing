@@ -13,7 +13,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Help &amp; Support — Verbinal Code</title>
-    <meta name="description" content="Help, FAQ and troubleshooting for Verbinal Code — your repository as a 3D world, on your Mac. Contact support@verbinal.com.">
+    <meta name="description" content="Help, FAQ and troubleshooting for Verbinal Code: opening projects, very large repositories, and connecting an AI coding assistant on your terms. Contact support@verbinal.com.">
     <meta name="author" content="Serhii Zautkin">
     <meta name="theme-color" content="#060a14">
     <link rel="icon" type="image/png" sizes="256x256" href="/assets/verbinal-code-icon-256.png">
@@ -38,6 +38,7 @@
             <a href="/verbinal-code">Verbinal Code</a>
             <a href="/verbinal-code/support">Support</a>
             <a href="/verbinal-code/privacy">Privacy</a>
+            <a href="/verbinal-code/terms">Terms</a>
         </nav>
             <!--LANGSWITCH--><div class="lang-switch" role="group" aria-label="Language / Langue"><a href="/verbinal-code/support" aria-current="page" hreflang="en">EN</a><a href="/fr/verbinal-code/support" hreflang="fr">FR</a></div><!--/LANGSWITCH-->
         </div>
@@ -50,29 +51,93 @@
 <h1>Help &amp; Support</h1>
 <p>Questions, bug reports and feature requests are welcome.</p>
 <ul>
-<li><strong>Support:</strong> <a href="mailto:support@verbinal.com">support@verbinal.com</a></li>
-<li><strong>Privacy:</strong> <a href="/verbinal-code/privacy">Privacy policy</a></li>
+<li><strong>Email:</strong> <a href="mailto:support@verbinal.com">support@verbinal.com</a>. In the app, <strong>Help&nbsp;&#9656; Report an Issue</strong> starts an email that already names your version.</li>
+<li><strong>Privacy:</strong> <a href="/verbinal-code/privacy">Privacy Policy</a> &middot; <strong>Terms:</strong> <a href="/verbinal-code/terms">Terms of Use</a></li>
+<li><strong>Requirements:</strong> macOS 14 Sonoma or later, on a Mac with Apple silicon.</li>
 </ul>
+
 <h2>Frequently asked questions</h2>
 <h3>What does Verbinal Code do?</h3>
-<p>It turns a folder of source code into CodeWorld: an interactive 3D archipelago of your project's modules, files and functions, connected by their dependencies &mdash; with a built-in editor to read and change the code.</p>
+<p>It turns a folder of source code into CodeWorld, an interactive 3D archipelago. Each island is a module, each building is a file, and the functions are the figures inside, all connected by their dependencies. A built-in editor lets you read and change the code. <strong>Help&nbsp;&#9656; What Verbinal Code Can Do&hellip;</strong> lists every control.</p>
+
 <h3>Do I need git?</h3>
-<p>No. Any folder of code opens without it. If git is installed (it comes with Xcode or Apple's Command Line Tools), you also get exact repository file lists and the History timeline. To install the tools, run <code>xcode-select --install</code> in Terminal.</p>
+<p>No. Any folder of code opens without it. If git is installed, you also get exact repository file lists and the History timeline. Git comes with Xcode or Apple's Command Line Tools; to install the tools, run <code>xcode-select --install</code> in Terminal.</p>
+
 <h3>How do I open a project?</h3>
-<p>Choose <strong>File &rsaquo; Open Folder&hellip;</strong>, or drag a folder onto the window. If you pick a sub-folder of a git repository, the app asks once for access to the repository's top folder, where git keeps its data.</p>
+<p>Choose <strong>File&nbsp;&#9656; Open Folder&hellip;</strong>, or drag a folder onto the window. If you pick a sub-folder of a git repository, the app asks once for access to the repository's top folder, where git keeps its data.</p>
+
 <h3>Does it work with very large repositories?</h3>
-<p>Yes. Large folders first open a slice of their files; the banner's <strong>Show all</strong> button loads everything. Past 60,000 files, folders become islands and a structural preview appears within seconds while the rest loads. Call links are per island in a repository that size: open an island to see the calls inside it, and open a large island again to split it into its sub-folders.</p>
+<p>Yes. A large folder first opens a slice of its files; the banner's <strong>Show all</strong> button loads everything. Past 60,000 files, folders become islands, and a structural preview appears within seconds while the rest loads. In a repository that size, call links are counted per island: open an island to see the calls inside it, and open a large island again to split it into its sub-folders.</p>
+
 <h3>Where is my data stored? Is it private?</h3>
-<p>On your Mac only. The app has no internet access, no account and no telemetry. See the <a href="/verbinal-code/privacy">privacy policy</a> for exactly what is stored where.</p>
-<h3>How do I connect an AI coding assistant (MCP)?</h3>
-<p>Open <strong>Settings</strong>, turn on the AI integration, then click <strong>Register with Claude Desktop</strong> and restart Claude Desktop (other MCP clients can be pointed at the app too). The app must be running for the assistant to reach it. The connection stays on your Mac.</p>
+<p>On your Mac only. The app has no internet access, no account and no telemetry. The <a href="/verbinal-code/privacy">Privacy Policy</a> lists exactly what is stored and where.</p>
+
+<h3>How do I connect an AI coding assistant?</h3>
+<p>Choose <strong>Help&nbsp;&#9656; Connect an AI Agent&hellip;</strong>. It walks you through these steps:</p>
+<ol>
+<li>Turn on <strong>Allow external AI agents</strong> (it is also in Settings&nbsp;&#9656; AI Agent).</li>
+<li>Set up your assistant:
+<ul>
+<li><strong>Claude Desktop:</strong> in Settings&nbsp;&#9656; MCP Clients, click <strong>Register with Claude Desktop</strong>, grant access to Claude's configuration folder when asked, then restart Claude Desktop.</li>
+<li><strong>Claude Code:</strong> copy the command shown in Settings&nbsp;&#9656; MCP Clients and run it in Terminal.</li>
+<li><strong>OpenAI Codex, Cursor, Gemini CLI, Windsurf, VS Code:</strong> copy the snippet shown for your assistant into the settings file named next to it.</li>
+</ul>
+</li>
+<li>Keep Verbinal Code running. The assistant reaches it only while it is open.</li>
+</ol>
+<p>When the assistant starts a session, Verbinal Code asks you to allow it.</p>
+
+<h3>What can an assistant change without asking me?</h3>
+<p>By default, an assistant can do these without asking:</p>
+<ul>
+<li>arrange the layout and islands;</li>
+<li>add notes, marks and legend entries;</li>
+<li>add new files to the repository;</li>
+<li>remove things an assistant made.</li>
+</ul>
+<p>Everything else waits for you in <strong>Pending Changes</strong>, including editing code, overwriting or deleting code, switching projects and changing Verbinal Code's settings.</p>
+<p>Looking around is not a change. During a session, an assistant may do these without approval:</p>
+<ul>
+<li>move the camera;</li>
+<li>switch panels;</li>
+<li>change the view or lighting;</li>
+<li>point at controls;</li>
+<li>put text on your clipboard for you to paste.</li>
+</ul>
+<p>Change which changes go ahead in Settings&nbsp;&#9656; AI Agent&nbsp;&#9656; <em>What an assistant may do without asking</em>. What every assistant is told (your AI Guide) changes only with your approval.</p>
+
+<h3>How do I see what an assistant did?</h3>
+<ul>
+<li><strong>Pending Changes</strong> opens on its own when a change waits for you. The robot in the toolbar shows how many are waiting. Each change says which assistant asked, what it would do and why.</li>
+<li><strong>Session logs:</strong> Settings&nbsp;&#9656; AI Agent&nbsp;&#9656; <strong>Show Session Logs&hellip;</strong> has one log per session: every call, change and decision. You can export them as text or JSON Lines. Logs are kept for 10 days.</li>
+<li><strong>Activity History</strong> in Settings&nbsp;&#9656; AI Agent lists recent changes by assistants.</li>
+<li>Things an assistant made (notes, slabs, marks, legend entries) carry a robot badge in their panels.</li>
+</ul>
+
+<h3>How do I stop an assistant?</h3>
+<p>End its session in Settings&nbsp;&#9656; AI Agent&nbsp;&#9656; Sessions (or in its session log), or turn off <strong>Allow external AI agents</strong>. Nothing can connect while it is off.</p>
+
 <h2>Troubleshooting</h2>
 <h3>The project opened, but there is no History</h3>
-<p>git was not found, so the folder opened as a plain folder. Install Xcode or the Command Line Tools (<code>xcode-select --install</code>) and open the folder again.</p>
+<p>git was not found, so the folder opened as a plain folder. Install Xcode or the Command Line Tools (<code>xcode-select --install</code>), then open the folder again.</p>
+
 <h3>Some files or folders are missing</h3>
-<p>Generated and dependency folders (such as <code>node_modules</code> or <code>build</code>) and hidden folders are skipped by default; show one again from the toolbar's <strong>Skip Directories</strong> menu or the <strong>Hidden islands</strong> list in the Slabs panel. A banner also tells you when a large folder is showing only part of its files.</p>
+<p>Generated and dependency folders (such as <code>node_modules</code> or <code>build</code>) and hidden folders are skipped by default. To show one again, use the toolbar's <strong>Skip Directories</strong> menu or the <strong>Hidden islands</strong> list in the Slabs panel. A banner also tells you when a large folder is showing only some of its files.</p>
+
 <h3>Callers say &ldquo;open the island&rdquo;</h3>
 <p>In repositories over 60,000 files, call links exist per island. Expand the island in the Bases panel and try again.</p>
+
+<h3>My assistant cannot connect</h3>
+<p>Check the following:</p>
+<ol>
+<li>Verbinal Code is running, and <strong>Allow external AI agents</strong> is on.</li>
+<li>Run <strong>Self-test</strong> in Settings&nbsp;&#9656; MCP Clients&nbsp;&#9656; Verify. It says what is missing.</li>
+<li>After registering with Claude Desktop, restart Claude Desktop.</li>
+<li>If the app warns that <strong>another Verbinal Code is running</strong>, quit the other copy and reconnect the assistant. An assistant may reach the other copy instead of this one.</li>
+</ol>
+
+<h3>An assistant says its change did not apply</h3>
+<p>It is probably waiting for you in Pending Changes. Apply or reject it there.</p>
 </div>
 </div>
 </main>
@@ -82,7 +147,7 @@
             <img src="/assets/verbinal-code-icon-256.png" alt="Verbinal Code" width="28" height="28" class="footer-app-icon">
             <span>Verbinal Code</span>
         </div>
-        <p class="footer-copy">&copy; 2026 Serhii Zautkin &middot; <a href="/verbinal-code/privacy">Privacy</a> &middot; <a href="/verbinal-code/support">Support</a> &middot; <a href="/">verbinal.com</a></p>
+        <p class="footer-copy">&copy; 2026 Serhii Zautkin &middot; <a href="/verbinal-code/privacy">Privacy</a> &middot; <a href="/verbinal-code/terms">Terms</a> &middot; <a href="/verbinal-code/support">Support</a> &middot; <a href="/">verbinal.com</a></p>
         <!--LANGSWITCH-FOOTER--><div class="lang-switch" role="group" aria-label="Language / Langue"><a href="/verbinal-code/support" aria-current="page" hreflang="en">EN</a><a href="/fr/verbinal-code/support" hreflang="fr">FR</a></div><!--/LANGSWITCH-FOOTER-->
     </div>
 </footer>

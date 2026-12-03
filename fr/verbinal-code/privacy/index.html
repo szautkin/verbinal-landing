@@ -13,7 +13,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Politique de confidentialité — Verbinal Code</title>
-    <meta name="description" content="Politique de confidentialité de Verbinal Code : aucun accès à Internet, aucun compte, aucune télémétrie. Le développeur ne recueille aucune donnée ; votre code reste sur votre Mac.">
+    <meta name="description" content="Politique de confidentialité de Verbinal Code : aucun accès à Internet, aucun compte, aucune télémétrie. Le développeur ne recueille aucune donnée, et l’app n’envoie votre code nulle part.">
     <meta name="author" content="Serhii Zautkin">
     <meta name="theme-color" content="#060a14">
     <link rel="icon" type="image/png" sizes="256x256" href="/assets/verbinal-code-icon-256.png">
@@ -39,6 +39,7 @@
             <a href="/fr/verbinal-code">Verbinal Code</a>
             <a href="/fr/verbinal-code/support">Support</a>
             <a href="/fr/verbinal-code/privacy">Confidentialité</a>
+            <a href="/fr/verbinal-code/terms">Conditions</a>
         </nav>
             <!--LANGSWITCH--><div class="lang-switch" role="group" aria-label="Language / Langue"><a href="/verbinal-code/privacy" hreflang="en">EN</a><a href="/fr/verbinal-code/privacy" aria-current="page" hreflang="fr">FR</a></div><!--/LANGSWITCH-->
         </div>
@@ -49,57 +50,118 @@
 <div class="container">
 <div class="doc-inner">
 <h1>Politique de confidentialité de Verbinal Code</h1>
-<p class="doc-meta">Dernière mise à jour&nbsp;: 2026-11-30</p>
+<p class="doc-meta">Dernière mise à jour&nbsp;: 2026-12-02</p>
 <p>Cette traduction française est fournie à titre indicatif. En cas de divergence, la <a href="/verbinal-code/privacy">version anglaise</a> fait foi.</p>
-<p>Verbinal Code est une app macOS native qui transforme un dossier de code source en un monde 3D interactif, avec un éditeur de code intégré. Elle fonctionne sur votre Mac et y garde votre code. Cette politique explique simplement ce qu’il advient de vos données &mdash; et ce qui ne leur arrive pas.</p>
-<p class="lede">En bref&nbsp;: <strong>Verbinal Code n’établit aucune connexion Internet, et le développeur ne recueille aucune donnée à votre sujet.</strong> Tout ce que l’app lit ou crée reste sur votre appareil.</p>
+<p>Verbinal Code est une app macOS native qui transforme un dossier de code source en un monde 3D interactif, avec un éditeur de code intégré et une connexion locale facultative pour les assistants de programmation IA. Elle fonctionne sur votre Mac et y garde votre code. Cette politique explique simplement ce qu’il advient de vos données, et ce qui ne leur arrive pas.</p>
+<p class="lede"><strong>En bref&nbsp;:</strong> Verbinal Code n’établit aucune connexion Internet, et le développeur ne recueille aucune donnée à votre sujet. Ce que l’app stocke reste sur votre appareil. Si vous connectez un assistant de programmation IA, cet assistant peut lire le projet que vous avez ouvert. S’il utilise un service en ligne, il peut envoyer ce qu’il lit à ce service, selon les conditions propres à l’assistant. Verbinal Code n’envoie lui-même votre code nulle part.</p>
 
 <h2>Ce que le développeur recueille</h2>
-<p><strong>Rien.</strong> Il n’y a aucun serveur exploité par le développeur, aucun compte, et aucun moyen pour votre code, vos fichiers ou des renseignements sur votre utilisation de l’app de nous parvenir.</p>
+<p><strong>Rien.</strong> Il n’y a ni serveur exploité par le développeur, ni compte. Rien de votre code, de vos fichiers ou de votre usage de l’app ne nous parvient jamais.</p>
 <ul>
-<li><strong>Aucun accès à Internet.</strong> L’app ne demande pas l’autorisation du bac à sable de macOS pour établir des connexions réseau&nbsp;; elle ne peut donc pas joindre Internet.</li>
-<li><strong>Aucune analytique, télémétrie ni suivi d’utilisation</strong>, de quelque nature que ce soit.</li>
+<li><strong>Aucun accès à Internet.</strong> L’app ne demande pas l’autorisation du bac à sable de macOS d’établir des connexions réseau&nbsp;; elle ne peut donc pas joindre Internet.</li>
+<li><strong>Aucune analytique, télémétrie ni mesure d’usage</strong>, de quelque sorte que ce soit.</li>
 <li><strong>Aucune publicité</strong> ni identifiant publicitaire.</li>
-<li><strong>Aucune trousse de développement tierce</strong> d’analytique, d’attribution ou de rapports de plantage.</li>
-<li><strong>Aucun suivi entre apps ou entre sites.</strong></li>
+<li><strong>Aucun SDK tiers d’analytique, d’attribution ou de rapports de plantage.</strong></li>
+<li><strong>Aucun pistage entre apps ou entre sites.</strong></li>
 </ul>
-<p>Le manifeste de confidentialité de l’app le confirme&nbsp;: aucun suivi et aucun type de données recueilli.</p>
+<p>Le manifeste de confidentialité de l’app dit la même chose&nbsp;: il ne déclare aucun pistage et aucun type de données recueillies.</p>
 
 <h2>Vos fichiers</h2>
-<p>Verbinal Code travaille sur le dossier que <em>vous</em> choisissez &mdash; au moyen du panneau d’ouverture standard, d’un glisser-déposer ou de «&nbsp;Ouvrir avec&nbsp;». Le bac à sable de macOS ne permet à l’app de lire et d’écrire que dans ce dossier (et dans son propre conteneur)&nbsp;; l’app mémorise votre choix pour rouvrir le dossier la prochaine fois.</p>
+<p>Verbinal Code travaille sur le dossier que vous choisissez, par <strong>File&nbsp;&#9656; Open Folder&hellip;</strong>, par glisser-déposer ou par Ouvrir avec. Le bac à sable de macOS ne permet à l’app de lire et d’écrire que dans ce dossier et dans le conteneur propre à l’app. L’app se souvient de votre choix pour pouvoir rouvrir le dossier la prochaine fois.</p>
 <ul>
-<li>L’app <strong>lit</strong> le dossier pour dessiner la visualisation et afficher les fichiers dans l’éditeur.</li>
-<li>Elle <strong>écrit</strong> dans vos fichiers seulement lorsque vous enregistrez une modification (ou activez l’enregistrement automatique), ou lorsque vous appliquez une refactorisation que vous avez prévisualisée.</li>
-<li>Si git est installé sur votre Mac (avec Xcode ou les outils de ligne de commande d’Apple), l’app l’exécute pour lire le dépôt &mdash; listes de fichiers et historique, au moyen de commandes en lecture seule. Aucun git ni autre programme n’est téléchargé ou inclus.</li>
+<li>L’app lit le dossier pour dessiner le monde 3D et afficher les fichiers dans l’éditeur.</li>
+<li>Elle n’écrit dans vos fichiers que&nbsp;:
+<ul>
+<li>quand vous enregistrez une modification, ou quand l’enregistrement automatique est activé&nbsp;;</li>
+<li>quand vous appliquez une refactorisation que vous avez prévisualisée&nbsp;;</li>
+<li>quand un assistant de programmation IA que vous avez connecté fait une modification que vos réglages permettent, ou que vous approuvez (voir plus bas).</li>
+</ul>
+</li>
+<li>Si git est installé sur votre Mac (il est fourni avec Xcode ou les outils de ligne de commande d’Apple), l’app l’exécute avec des commandes en lecture seule pour lire la liste des fichiers et l’historique du dépôt. L’app n’intègre ni ne télécharge git ni aucun autre programme.</li>
 </ul>
 
 <h2>Données stockées sur votre appareil</h2>
 <ul>
-<li><strong>Les données de chaque projet</strong> &mdash; la disposition des îles, vos notes, vos marques et un cache de l’analyse &mdash; sont stockées dans le conteneur du bac à sable de l’app (sous <code>~/Library/Containers/</code>).</li>
-<li><strong>Disposition dans le dépôt (facultatif)&nbsp;:</strong> si vous choisissez d’enregistrer la disposition d’un projet dans le dépôt, l’app écrit un petit dossier <code>.verbinal-code</code> dans ce projet (votre disposition et vos marques de fichiers), que vous pouvez valider et partager. Cette option est désactivée tant que vous ne l’activez pas &mdash; sauf si le projet contient déjà ce dossier (par exemple, validé par un collègue)&nbsp;; l’app le tient alors à jour.</li>
-<li><strong>Les préférences</strong> (par exemple l’apparence et les panneaux) sont stockées comme des réglages d’app macOS standard.</li>
-<li><strong>Les exportations</strong> sont écrites uniquement à l’emplacement que vous choisissez dans la fenêtre d’enregistrement.</li>
+<li><strong>Les données de chaque projet</strong> restent dans le conteneur du bac à sable de l’app (sous <code>~/Library/Containers/</code>). Elles comprennent la disposition de vos îles, vos notes, vos marques, un cache de l’analyse, et un registre des éléments qu’un assistant de programmation IA a créés.</li>
+<li><strong>Disposition facultative dans le dépôt.</strong> Si vous activez <strong>Store layout in repo</strong>, l’app écrit dans le projet un petit dossier <code>.verbinal-code</code> qui contient votre disposition et les marques de vos fichiers, pour que vous puissiez les valider (commit) et les partager. C’est désactivé tant que vous ne l’activez pas. Si le projet contient déjà ce dossier (par exemple parce qu’un coéquipier l’a validé), l’app le tient à jour.</li>
+<li><strong>Les préférences</strong>, comme l’apparence et les réglages des panneaux, sont stockées comme des réglages d’app macOS ordinaires.</li>
+<li><strong>Les exportations</strong> que vous faites ne sont écrites qu’à l’endroit choisi dans la zone de dialogue d’enregistrement. Un journal de session qu’un assistant exporte reste dans le conteneur de l’app.</li>
 </ul>
-<p>Rien de tout cela ne quitte votre appareil de lui-même&nbsp;: aucune synchronisation, aucune sauvegarde infonuagique, aucun téléversement.</p>
+<p>Rien de tout cela ne quitte votre appareil de lui-même. Il n’y a ni synchronisation, ni sauvegarde infonuagique, ni téléversement.</p>
 
-<h2>Connexion locale facultative pour les assistants de programmation IA (MCP)</h2>
-<p>Verbinal Code peut, si vous le souhaitez, permettre à d’autres apps du même Mac &mdash; par exemple un assistant de programmation IA &mdash; de s’y connecter au moyen d’un canal local, sur l’appareil (un socket de domaine Unix dans le conteneur partagé de l’app). Cette fonction est <strong>désactivée par défaut</strong> et ne démarre que si vous l’activez. Un outil connecté peut consulter la visualisation et lire le projet ouvert&nbsp;; les outils qui modifieraient des fichiers ne sont pas offerts en utilisation normale.</p>
-<p>La connexion elle-même est entièrement locale et n’envoie rien sur Internet. Si vous connectez un assistant qui utilise un service en ligne, l’usage qu’il fait des renseignements qu’il lit relève de sa propre politique de confidentialité. Si vous choisissez «&nbsp;Register with Claude Desktop&nbsp;», l’app vous demande l’accès au dossier de configuration de cette app et ajoute une entrée à son fichier de configuration (en conservant une copie de sauvegarde)&nbsp;; rien n’y est écrit sans votre autorisation explicite.</p>
+<h2>Assistants de programmation IA (facultatifs, sur votre Mac)</h2>
+<p>Verbinal Code peut laisser un assistant de programmation IA installé sur le même Mac, comme Claude Desktop, Claude Code, Codex ou Cursor, s’y connecter par le Model Context Protocol (MCP). La connexion est un canal local dans le conteneur partagé de l’app (un socket de domaine Unix). Ce n’est pas une connexion réseau.</p>
+<ul>
+<li><strong>Désactivé par défaut.</strong> Rien ne peut se connecter tant que vous n’activez pas <strong>Allow external AI agents</strong> dans Settings&nbsp;&#9656; AI Agent.</li>
+<li><strong>Vous autorisez chaque session.</strong> Chaque assistant doit d’abord demander une session, et vous choisissez Allow ou Deny. Une session dure jusqu’à ce que vous y mettiez fin, ou jusqu’à ce qu’elle n’ait fait aucun appel pendant un délai donné (une heure, à moins que vous ne le changiez).</li>
+<li><strong>Ce qu’un assistant connecté peut faire.</strong> Il peut&nbsp;:
+<ul>
+<li>voir le monde 3D et les commandes de l’app&nbsp;;</li>
+<li>lire les fichiers du projet que vous avez ouvert&nbsp;;</li>
+<li>prendre des images des fenêtres de l’app elle-même (jamais de quoi que ce soit d’autre à votre écran)&nbsp;;</li>
+<li>changer la vue comme le ferait un clic (déplacer la caméra, ouvrir des panneaux, changer l’éclairage) et pointer des commandes&nbsp;;</li>
+<li>mettre du texte dans votre presse-papiers pour que vous le colliez, comme un chemin ou une commande&nbsp;;</li>
+<li>faire des modifications, dans les limites que vous fixez.</li>
+</ul>
+<p>Regarder, pointer et copier dans le presse-papiers ne sont pas des modifications&nbsp;: ils ne demandent donc aucune approbation pendant une session.</p>
+<p>Certains types de modifications s’appliquent aussitôt par défaut&nbsp;: la disposition et les îles&nbsp;; les notes, les marques et la légende&nbsp;; les nouveaux fichiers dans le dépôt&nbsp;; et le retrait de ce qu’un assistant a créé. Tous les autres types attendent dans <strong>Pending Changes</strong> que vous les appliquiez ou les rejetiez, dont la modification du code, l’écrasement ou la suppression de code, le changement de projet et la modification des réglages de Verbinal Code (comme l’enregistrement automatique ou les dossiers ignorés). Vous choisissez dans Settings&nbsp;&#9656; AI Agent quels types peuvent se faire sans vous demander. Chaque modification porte la raison donnée par l’assistant, et les éléments créés par un assistant sont signalés comme tels dans l’app.</p>
+</li>
+<li><strong>Où votre code peut aller.</strong> La connexion elle-même ne quitte jamais votre Mac. Mais un assistant qui fonctionne grâce à un service en ligne peut envoyer à ce service ce qu’il lit&nbsp;: du code, des noms de fichiers, des images des fenêtres de l’app et son journal de session. Ces données sont traitées selon les conditions et la politique de confidentialité de l’assistant, pas selon celle-ci. Verbinal Code ne peut ni voir ni contrôler ce qu’un assistant fait de ce qu’il lit.</li>
+<li><strong>Le texte que vous écrivez pour les assistants.</strong> L’app donne à chaque assistant connecté&nbsp;:
+<ul>
+<li>votre AI Guide (les guides et les consignes permanentes que vous écrivez dans Settings&nbsp;&#9656; AI Agent&nbsp;&#9656; Show AI Guide&hellip;)&nbsp;;</li>
+<li>les consignes que vous fixez pour une session.</li>
+</ul>
+</li>
+</ul>
+
+<h3>Ce que les assistants ont fait&nbsp;: les traces gardées sur votre Mac</h3>
+<p>Pour que vous puissiez toujours voir ce qu’un assistant a fait, l’app garde ceci dans son conteneur&nbsp;:</p>
+<ul>
+<li><strong>Les journaux de session.</strong> Il y a un journal par session. Il contient&nbsp;:
+<ul>
+<li>le nom et le but que l’assistant a donnés, et l’app qui l’a connecté&nbsp;;</li>
+<li>les consignes données à la session&nbsp;;</li>
+<li>chaque appel, chaque modification et sa raison, et vos décisions.</li>
+</ul>
+<p>Les journaux sont gardés 10 jours et 10&nbsp;Mo au total. Une session encore ouverte garde son journal. Lisez, exportez ou supprimez les journaux dans Settings&nbsp;&#9656; AI Agent&nbsp;&#9656; Show Session Logs&hellip;. Un assistant peut lire le journal de sa propre session. Il peut lister les autres journaux (qui, quand, combien d’appels), mais il ne peut pas lire leur contenu.</p>
+</li>
+<li><strong>Activity History.</strong> C’est une courte liste de ce que les assistants ont modifié, du plus récent au plus ancien, d’au plus 200 entrées. Vous pouvez la vider dans Settings&nbsp;&#9656; AI Agent.</li>
+<li><strong>Pending Changes.</strong> Ce sont les modifications qui attendent votre décision&nbsp;; elles peuvent contenir du code proposé. Chacune reste jusqu’à ce que vous l’appliquiez ou la rejetiez.</li>
+<li><strong>Les sessions autorisées</strong>, pour qu’un assistant que vous avez autorisé puisse continuer après le redémarrage de l’app, jusqu’à la fin de la session.</li>
+<li><strong>Le journal système de macOS.</strong> Pour chaque appel d’un assistant, l’app écrit une ligne&nbsp;: l’outil, le résultat, la durée et une empreinte (hachage) des arguments. La ligne ne contient jamais les arguments ni le contenu d’un fichier. Le journal système reste sur votre Mac, selon les règles propres à macOS.</li>
+</ul>
+
+<h3>Enregistrer Verbinal Code auprès d’un assistant</h3>
+<ul>
+<li><strong>Claude Desktop.</strong> Si vous cliquez sur <strong>Register with Claude Desktop</strong>, l’app vous demande l’accès au dossier de configuration de Claude. Elle ajoute ensuite une entrée au fichier de configuration de ce dossier, après avoir enregistré une copie de sauvegarde du fichier. Rien n’y est écrit sans votre autorisation.</li>
+<li><strong>Les autres assistants</strong> (Claude Code, OpenAI Codex, Cursor, Gemini CLI, Windsurf, VS Code). L’app vous montre une commande ou un extrait de réglages à copier. Elle ne modifie pas leurs fichiers.</li>
+</ul>
+
+<h2>Liens, courriel et rapports de plantage</h2>
+<ul>
+<li><strong>Help, Privacy Policy et la page de téléchargement de Claude</strong> s’ouvrent dans votre navigateur web, et <strong>Report an Issue</strong> ouvre un nouveau courriel dans votre app de messagerie, avec la version de l’app dans l’objet. C’est le navigateur ou l’app de messagerie qui établit ces connexions, pas Verbinal Code.</li>
+<li><strong>Si vous nous écrivez</strong>, nous recevons votre adresse courriel et ce que vous écrivez. Nous ne les utilisons que pour vous répondre.</li>
+<li><strong>Rapports de plantage.</strong> Si vous avez choisi dans macOS de partager les données de plantage avec les développeurs d’apps (Réglages Système&nbsp;&#9656; Confidentialité et sécurité&nbsp;&#9656; Analyse et améliorations), Apple peut fournir au développeur des rapports de plantage de cette app. Ils viennent d’Apple, selon la politique de confidentialité d’Apple. L’app ne contient aucun outil de rapport de plantage qui lui soit propre.</li>
+<li><strong>Ce site web.</strong> Cette politique couvre l’app. Le site verbinal.com, y compris cette page, utilise Google Analytics pour compter les visites. C’est distinct de l’app, qui ne contient aucune analytique.</li>
+</ul>
 
 <h2>Vos choix</h2>
 <ul>
-<li><strong>Supprimer vos données&nbsp;:</strong> supprimer l’app et son conteneur efface tout ce qu’elle a stocké, y compris les autorisations de dossiers qu’elle avait mémorisées. Un dossier <code>.verbinal-code</code> dans un dépôt est un dossier ordinaire que vous pouvez supprimer.</li>
-<li><strong>Arrêter la connexion locale&nbsp;:</strong> désactivez l’intégration IA dans les Réglages en tout temps.</li>
+<li><strong>Arrêter les assistants.</strong> Désactivez <strong>Allow external AI agents</strong> à tout moment, mettez fin à une session, ou refusez celle qui demande à commencer.</li>
+<li><strong>Choisir ce qui demande votre approbation</strong>, dans Settings&nbsp;&#9656; AI Agent. Les modifications du code la demandent par défaut.</li>
+<li><strong>Supprimer les traces.</strong> Supprimez un journal de session ou tous les journaux fermés, et videz Activity History.</li>
+<li><strong>Tout supprimer.</strong> Supprimer l’app et son conteneur (<code>~/Library/Containers/</code>) efface tout ce qu’elle a stocké, y compris les autorisations de dossiers dont elle se souvenait. Un dossier <code>.verbinal-code</code> dans un dépôt est un dossier ordinaire que vous pouvez supprimer. Pour annuler un enregistrement auprès de Claude Desktop, retirez l’entrée Verbinal Code de la configuration de Claude, ou restaurez la copie de sauvegarde placée à côté.</li>
 </ul>
 
 <h2>Enfants</h2>
-<p>Verbinal Code est un outil de développement destiné au grand public et ne s’adresse pas aux enfants. Le développeur ne recueille sciemment aucun renseignement personnel, y compris auprès d’enfants &mdash; puisqu’il n’en recueille aucun.</p>
+<p>Verbinal Code est un outil de développement destiné au grand public, qui ne vise pas les enfants. Le développeur ne recueille aucun renseignement personnel de qui que ce soit, y compris des enfants.</p>
 
 <h2>Modifications de cette politique</h2>
-<p>Si cette politique change, nous mettrons cette page à jour et réviserons la date de «&nbsp;Dernière mise à jour&nbsp;» ci-dessus. Les changements importants y figureront avant leur entrée en vigueur.</p>
+<p>Si cette politique change, nous mettrons à jour cette page et sa date de «&nbsp;Dernière mise à jour&nbsp;». Les changements importants paraîtront ici avant de prendre effet.</p>
 
-<h2>Nous joindre</h2>
-<p>Les questions au sujet de cette politique ou des pratiques de confidentialité de l’app peuvent être envoyées à <a href="mailto:support@verbinal.com">support@verbinal.com</a>.</p>
+<h2>Contact</h2>
+<p>Questions sur cette politique ou sur les pratiques de confidentialité de l’app&nbsp;: <a href="mailto:support@verbinal.com">support@verbinal.com</a>.</p>
 </div>
 </div>
 </main>
@@ -109,7 +171,7 @@
             <img src="/assets/verbinal-code-icon-256.png" alt="Verbinal Code" width="28" height="28" class="footer-app-icon">
             <span>Verbinal Code</span>
         </div>
-        <p class="footer-copy">&copy; 2026 Serhii Zautkin &middot; <a href="/fr/verbinal-code/privacy">Confidentialité</a> &middot; <a href="/fr/verbinal-code/support">Support</a> &middot; <a href="/fr/">verbinal.com</a></p>
+        <p class="footer-copy">&copy; 2026 Serhii Zautkin &middot; <a href="/fr/verbinal-code/privacy">Confidentialité</a> &middot; <a href="/fr/verbinal-code/terms">Conditions</a> &middot; <a href="/fr/verbinal-code/support">Support</a> &middot; <a href="/fr/">verbinal.com</a></p>
         <!--LANGSWITCH-FOOTER--><div class="lang-switch" role="group" aria-label="Language / Langue"><a href="/verbinal-code/privacy" hreflang="en">EN</a><a href="/fr/verbinal-code/privacy" aria-current="page" hreflang="fr">FR</a></div><!--/LANGSWITCH-FOOTER-->
     </div>
 </footer>
